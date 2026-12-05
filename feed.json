@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T10:54:02+03:00",
+ "guncelleme": "2026-12-05T12:02:34+03:00",
  "gunler": [
   {
    "tarih": "2026-12-05",
@@ -19,6 +19,27 @@
     {
      "gorsel": "2026-12-05/hikaye_2.jpg",
      "tasarim": "dergi"
+    },
+    {
+     "gorsel": "2026-12-05/hikaye_soru.jpg",
+     "tasarim": "soru-orman",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Bir kadın renkleri, yüzleri ve yazıları net görüyor; ama akan çay ona donmuş gibi geliyor, arabalar bir anda beliriyor.",
+      "soru": "Beyninin hangi bölgesi etkilendi?",
+      "siklar": [
+       "İki yanda şakak-ense birleşimi (V5/MT)",
+       "İki yanda birincil görme korteksi (V1)",
+       "Sağ parietal lob",
+       "Görme sinirlerinin çaprazı (kiazma)"
+      ],
+      "dogru": 0,
+      "aciklama": "Şakak-ense birleşimindeki V5/MT, hareketi algılamaya özeldir. Zihl ve ark. (1983) hastası LM'de iki yanlı hasar sonrası hareket görme kayboldu: akinetopsi.",
+      "kaynak": "Zihl ve ark. (1983)"
+     },
+     "metin": "Vaka sorusu\n\nBir kadın renkleri, yüzleri ve yazıları net görüyor; ama akan çay ona donmuş gibi geliyor, arabalar bir anda beliriyor.\n\nÇıkartma sorusu: Beyninin hangi bölgesi etkilendi?\n\nŞıklar:\nA) İki yanda şakak-ense birleşimi (V5/MT)\nB) İki yanda birincil görme korteksi (V1)\nC) Sağ parietal lob\nD) Görme sinirlerinin çaprazı (kiazma)\n\nDoğru cevap: A) İki yanda şakak-ense birleşimi (V5/MT)\n\nAçıklama: Şakak-ense birleşimindeki V5/MT, hareketi algılamaya özeldir. Zihl ve ark. (1983) hastası LM'de iki yanlı hasar sonrası hareket görme kayboldu: akinetopsi.\nKaynak: Zihl ve ark. (1983)"
     }
    ]
   },
