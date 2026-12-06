@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-05T12:05:38+03:00",
+ "guncelleme": "2026-12-06T10:42:46+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-06",
+   "post": {
+    "gorsel": "2026-12-06/post.jpg",
+    "baslik": "Egzersizle güçlenen gizli bir beyin devresi keşfedildi.",
+    "ust_ozet": "Fareler üzerinde yapılan üç haftalık bir egzersiz çalışmasında, beynin ventromedial hipotalamus bölgesindeki SF1 nöronları susturulduğunda dayanıklılık gelişiminin durduğu, bu nöronlar uyarıldığında ise dayanıklılığın egzersizle elde edilenin ötesine geçtiği bulundu.",
+    "aciklama": "Egzersiz sadece kasları mı güçlendiriyor, yoksa beyin de işin içinde mi?\n\nPenn Üniversitesi'nden Betley ve ekibi, farelerde ventromedial hipotalamus bölgesindeki SF1 adı verilen sinir hücrelerinin egzersiz sonrası en az bir saat boyunca aktif kaldığını fark etti. Araştırmacılar bu nöronları susturduğunda, üç haftalık düzenli egzersize rağmen hayvanların dayanıklılığı artmadı ve gelişim tamamen durdu.\n\nTam tersi deneyde ise bu nöronların aktivitesi yapay olarak artırıldığında, dayanıklılık yalnızca egzersizle elde edilenin ötesine geçti; yani beyin devresi egzersizin bazı etkilerini taklit edip güçlendirdi. Üstelik tekrarlayan antrenmanlar bu devreyi zamanla daha da güçlendiriyor.\n\nBulgular henüz preklinik aşamada olsa da bilim insanları, inme geçirmiş ya da hareket kısıtlılığı olan kişilerde egzersizin bazı faydalarını taklit edecek tedaviler geliştirmeyi umuyor.\n\nKaynak: Kindel, M., Post, R. J., Grose, K., Lantier, L., Hwang, E., Carty, J. R. E., Dohnalová, L., Lepeak, L., Kern, H. C., Villari, R., Goldstein, N., Lo, E., Yeung, A., Richie, L., Skelly, B., Golub, J., Rai, M., Fujikawa, T., Ayala, J. E., ... Betley, J. N. (2026). Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance. Neuron, 114(9), 1564. https://doi.org/10.1016/j.neuron.2025.12.033\n\n#nörobilim #beyin #psikoloji #egzersiz #hipotalamus",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+    "doi": "10.1016/j.neuron.2025.12.033"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-06/hikaye_1.jpg",
+     "tasarim": "dort-kart"
+    },
+    {
+     "gorsel": "2026-12-06/hikaye_2.jpg",
+     "tasarim": "iki-renk"
+    },
+    {
+     "gorsel": "2026-12-06/hikaye_soru.jpg",
+     "tasarim": "soru-mercan",
+     "tur": "soru",
+     "soru_turu": "arastirma",
+     "soru": {
+      "etiket": "ARAŞTIRMA SORUSU",
+      "metin": "Fareler üç hafta boyunca egzersiz yaptırılırken ventromedial hipotalamustaki SF1 nöronlarının aktivitesiyle oynandı.",
+      "soru": "SF1 nöronları susturulunca dayanıklılık gelişimine ne oldu?",
+      "siklar": [
+       "Durdu",
+       "Hızlandı",
+       "Değişmedi",
+       "İki katına çıktı"
+      ],
+      "dogru": 0,
+      "aciklama": "Nöronlar susturulduğunda, üç haftalık egzersize rağmen dayanıklılık gelişimi durdu ve bir daha başlamadı.",
+      "kaynak": "Kindel, M., Post, R. J., Grose, K., Lantier, L., Hwang, E., Carty, J. R. E., Dohnalová, L., Lepeak, L., Kern, H. C., Villari, R., Goldstein, N., Lo, E., Yeung, A., Richie, L., Skelly, B., Golub, J., Rai, M., Fujikawa, T., Ayala, J. E., ... Betley, J. N. (2026). Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance. Neuron, 114(9), 1564. https://doi.org/10.1016/j.neuron.2025.12.033"
+     },
+     "metin": "Araştırma sorusu\n\nFareler üç hafta boyunca egzersiz yaptırılırken ventromedial hipotalamustaki SF1 nöronlarının aktivitesiyle oynandı.\n\nÇıkartma sorusu: SF1 nöronları susturulunca dayanıklılık gelişimine ne oldu?\n\nŞıklar:\nA) Durdu\nB) Hızlandı\nC) Değişmedi\nD) İki katına çıktı\n\nDoğru cevap: A) Durdu\n\nAçıklama: Nöronlar susturulduğunda, üç haftalık egzersize rağmen dayanıklılık gelişimi durdu ve bir daha başlamadı.\nKaynak: Kindel, M., Post, R. J., Grose, K., Lantier, L., Hwang, E., Carty, J. R. E., Dohnalová, L., Lepeak, L., Kern, H. C., Villari, R., Goldstein, N., Lo, E., Yeung, A., Richie, L., Skelly, B., Golub, J., Rai, M., Fujikawa, T., Ayala, J. E., ... Betley, J. N. (2026). Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance. Neuron, 114(9), 1564. https://doi.org/10.1016/j.neuron.2025.12.033"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-05",
    "post": {
