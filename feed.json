@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T10:42:46+03:00",
+ "guncelleme": "2026-12-06T12:23:18+03:00",
  "gunler": [
   {
    "tarih": "2026-12-06",
@@ -24,22 +24,22 @@
      "gorsel": "2026-12-06/hikaye_soru.jpg",
      "tasarim": "soru-mercan",
      "tur": "soru",
-     "soru_turu": "arastirma",
+     "soru_turu": "bolge",
      "soru": {
-      "etiket": "ARAŞTIRMA SORUSU",
-      "metin": "Fareler üç hafta boyunca egzersiz yaptırılırken ventromedial hipotalamustaki SF1 nöronlarının aktivitesiyle oynandı.",
-      "soru": "SF1 nöronları susturulunca dayanıklılık gelişimine ne oldu?",
+      "etiket": "BEYİN HARİTASI",
+      "metin": "",
+      "soru": "Gözden gelen görüntü önce beynin hangi lobunda işlenir?",
       "siklar": [
-       "Durdu",
-       "Hızlandı",
-       "Değişmedi",
-       "İki katına çıktı"
+       "Alın lobu",
+       "Şakak lobu",
+       "Ense lobu",
+       "Beyincik"
       ],
-      "dogru": 0,
-      "aciklama": "Nöronlar susturulduğunda, üç haftalık egzersize rağmen dayanıklılık gelişimi durdu ve bir daha başlamadı.",
-      "kaynak": "Kindel, M., Post, R. J., Grose, K., Lantier, L., Hwang, E., Carty, J. R. E., Dohnalová, L., Lepeak, L., Kern, H. C., Villari, R., Goldstein, N., Lo, E., Yeung, A., Richie, L., Skelly, B., Golub, J., Rai, M., Fujikawa, T., Ayala, J. E., ... Betley, J. N. (2026). Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance. Neuron, 114(9), 1564. https://doi.org/10.1016/j.neuron.2025.12.033"
+      "dogru": 2,
+      "aciklama": "Ense (oksipital) lobu, yani kafanın arkası. Gözler önde olsa da görme merkezi arkadadır; başın arkasından yaralanan askerlerde görme alanında kayıplar görüldü.",
+      "kaynak": "Inouye (1909); Holmes (1918, British Journal of Ophthalmology)"
      },
-     "metin": "Araştırma sorusu\n\nFareler üç hafta boyunca egzersiz yaptırılırken ventromedial hipotalamustaki SF1 nöronlarının aktivitesiyle oynandı.\n\nÇıkartma sorusu: SF1 nöronları susturulunca dayanıklılık gelişimine ne oldu?\n\nŞıklar:\nA) Durdu\nB) Hızlandı\nC) Değişmedi\nD) İki katına çıktı\n\nDoğru cevap: A) Durdu\n\nAçıklama: Nöronlar susturulduğunda, üç haftalık egzersize rağmen dayanıklılık gelişimi durdu ve bir daha başlamadı.\nKaynak: Kindel, M., Post, R. J., Grose, K., Lantier, L., Hwang, E., Carty, J. R. E., Dohnalová, L., Lepeak, L., Kern, H. C., Villari, R., Goldstein, N., Lo, E., Yeung, A., Richie, L., Skelly, B., Golub, J., Rai, M., Fujikawa, T., Ayala, J. E., ... Betley, J. N. (2026). Exercise-induced activation of ventromedial hypothalamic steroidogenic factor-1 neurons mediates improvements in endurance. Neuron, 114(9), 1564. https://doi.org/10.1016/j.neuron.2025.12.033"
+     "metin": "Beyin haritası\n\nÇıkartma sorusu: Gözden gelen görüntü önce beynin hangi lobunda işlenir?\n\nŞıklar:\nA) Alın lobu\nB) Şakak lobu\nC) Ense lobu\nD) Beyincik\n\nDoğru cevap: C) Ense lobu\n\nAçıklama: Ense (oksipital) lobu, yani kafanın arkası. Gözler önde olsa da görme merkezi arkadadır; başın arkasından yaralanan askerlerde görme alanında kayıplar görüldü.\nKaynak: Inouye (1909); Holmes (1918, British Journal of Ophthalmology)"
     }
    ]
   },
