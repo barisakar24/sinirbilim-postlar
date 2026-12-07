@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-06T12:23:18+03:00",
+ "guncelleme": "2026-12-07T18:28:45+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-07",
+   "post": {
+    "gorsel": "2026-12-07/post.jpg",
+    "baslik": "Beyin gibi öğrenen küçük elektronik cihaz geliştirildi.",
+    "ust_ozet": "Würzburg ve Dresden üniversitelerinden araştırmacılar, biyolojik sinir sistemlerinin öğrenme özelliğini taklit eden elektronik bir cihaz geliştirdi. Lantan alüminat ve stronsiyum titanat adlı iki oksit malzemenin arayüzünde oluşan ince iletken tabaka sayesinde transistör, memristor ve memkapasitör gibi işlevleri tek bir nanoyapıda birleştirmeyi başardılar.",
+    "aciklama": "Bir elektronik devre, insan beyni gibi deneyimlerden öğrenebilir mi?\n\nWürzburg ve Dresden üniversitelerinden bir araştırma ekibi, lantan alüminat (LAO) ve stronsiyum titanat (STO) adlı iki yalıtkan oksit malzemeyi üst üste yerleştirerek aralarında son derece ince, iletken bir bölge oluşturdu. Bu arayüzden akım geçtiğinde oksijen atomlarının yer değiştirdiğini ve bunun elektriksel direnci değiştirdiğini, yani yapının tıpkı dış uyaranlarla eğitilen bir sinir ağı gibi 'eğitilebilir' hale geldiğini gösterdiler.\n\nAraştırmacılar aynı nanoyapıyı farklı şekillerde kablolayarak tek bir bileşenin transistör, hafıza direnci (memristor) ya da elektrik geçmişine bağlı kapasitans gösteren memkapasitör gibi davranabildiğini ortaya koydu; yani cihaz bir tür elektronik 'her işe yarar' parça haline geliyor.\n\nBilim insanları bu teknolojinin ileride giyilebilir sensörlerde kalp atışı, kan basıncı, vücut sıcaklığı ya da kan şekeri gibi verileri enerji verimli şekilde anlık olarak analiz edebilecek biyosensörlere dönüşebileceğini belirtiyor. Çalışma şimdilik temel bilim aşamasında olsa da yeni nesil enerji verimli bilgisayar donanımları için önemli bir potansiyel taşıyor.\n\nKaynak: Pradhan, S., Miller, K., Hartmann, F., Spring, M., Gabel, J., Leikert, B., Kuhn, S., Kamp, M., Lopez-Richard, V., Sing, M., Claessen, R., & Höfling, S. (2026). Oxide interface-based polymorphic electronic devices for neuromorphic computing. Nature Communications, 17(1). https://doi.org/10.1038/s41467-026-71642-2\n\n#nörobilim #beyin #teknoloji #yapayzeka #bilim",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+    "doi": "10.1038/s41467-026-71642-2"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-07/hikaye_1.jpg",
+     "tasarim": "minimal"
+    },
+    {
+     "gorsel": "2026-12-07/hikaye_2.jpg",
+     "tasarim": "gece-lab"
+    },
+    {
+     "gorsel": "2026-12-07/hikaye_soru.jpg",
+     "tasarim": "soru-gazete",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Kolunu kaybeden bir genç birkaç hafta sonra fark ediyor: Yanağına pamukla dokunulunca, olmayan elinin parmaklarında da dokunuş hissediyor.",
+      "soru": "Beyinde ne oluyor?",
+      "siklar": [
+       "Yanağındaki sinirler kola uzamış",
+       "Hayal gücü dokunuşu taklit ediyor",
+       "Yüzün haritası elinkine yayılmış",
+       "Omuriliğinde kısa devre oluşmuş"
+      ],
+      "dogru": 2,
+      "aciklama": "Beynin beden haritasında el ve yüz komşudur. Elden sinyal gelmeyince yüzden gelen dokunuş boşalan el bölgesini de uyarır.",
+      "kaynak": "Ramachandran, Rogers-Ramachandran ve Stewart (1992, Science)"
+     },
+     "metin": "Vaka sorusu\n\nKolunu kaybeden bir genç birkaç hafta sonra fark ediyor: Yanağına pamukla dokunulunca, olmayan elinin parmaklarında da dokunuş hissediyor.\n\nÇıkartma sorusu: Beyinde ne oluyor?\n\nŞıklar:\nA) Yanağındaki sinirler kola uzamış\nB) Hayal gücü dokunuşu taklit ediyor\nC) Yüzün haritası elinkine yayılmış\nD) Omuriliğinde kısa devre oluşmuş\n\nDoğru cevap: C) Yüzün haritası elinkine yayılmış\n\nAçıklama: Beynin beden haritasında el ve yüz komşudur. Elden sinyal gelmeyince yüzden gelen dokunuş boşalan el bölgesini de uyarır.\nKaynak: Ramachandran, Rogers-Ramachandran ve Stewart (1992, Science)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-06",
    "post": {
