@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-08T18:33:11+03:00",
+ "guncelleme": "2026-12-09T00:52:29+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-09",
+   "post": {
+    "gorsel": "2026-12-09/post.jpg",
+    "baslik": "Alzheimer'da gözden kaçan bir enzim ortaya çıktı.",
+    "ust_ozet": "İspanya'daki araştırmacılar, Alzheimer hastalarının frontal korteks dokusu ve beyin omurilik sıvısında meprin-β adlı bir enzimin aktif formunun arttığını buldu; insan nöronlarını beta-amiloide maruz bıraktıklarında da bu enzimin belirgin şekilde yükseldiğini gözlemlediler.",
+    "aciklama": "Alzheimer araştırmalarında herkesin dikkati tek bir enzime mi kilitlenmişti?\n\nİspanya'daki Sinirbilim Enstitüsü'nden Javier Sáez Valero liderliğindeki ekip, BACE1 dışında meprin-β adlı bir enzimin de hastalıkta rol oynayabileceğini keşfetti. Araştırmacılar, farklı Alzheimer evrelerindeki kişilerin frontal korteks doku örneklerini hastalığı olmayanlarla karşılaştırdı ve Braak evreleme sistemini kullandı; ileri evrelerde aktif meprin-β düzeyinin belirgin biçimde arttığını, erken evrelerde ise böyle bir artış görülmediğini tespit etti.\n\nEkip ayrıca Alzheimer hastalarının beyin omurilik sıvısında da aktif meprin-β seviyelerinin yükseldiğini belirledi; bu sıvı bel iğnesiyle alınabildiğinden enzim olası bir biyobelirteç adayı olarak öne çıkıyor. Beta-amiloid birikimiyle bağlantıyı test etmek için genetiği değiştirilmiş sıçanlardan alınan sıvı örnekleri incelendi ve bu hayvanlarda da aktif meprin-β artışı gözlendi.\n\nAraştırmacılar son olarak, kök hücrelerden laboratuvarda üretilen insan nöronlarını Aβ42 adlı beta-amiloid formuna maruz bıraktı; bunun sonucunda meprin-β seviyelerinde belirgin bir artış saptandı. Bilim insanları, bu bulguların enzimin hastalık belirteci olarak kullanılabilirliğini kanıtlamak için daha fazla araştırmaya ihtiyaç olduğunu vurguluyor.\n\nKaynak: Escamilla, S., Avilés-Granados, C., Márquez-Marco, C., Keller, M., Sánchez-Domínguez, I., Cuchillo-Ibáñez, I., Aguado, F., Zetterberg, H., Pietrzik, C. U., & Sáez-Valero, J. (2026). Meprin-β levels are increased in the brain and the cerebrospinal fluid of Alzheimer's disease patients. Alzheimer's Research & Therapy, 18(1). https://doi.org/10.1186/s13195-026-02092-7\n\n#nörobilim #beyin #psikoloji #alzheimer #biyoloji",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+    "doi": "10.1186/s13195-026-02092-7"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-09/hikaye_1.jpg",
+     "tasarim": "dergi"
+    },
+    {
+     "gorsel": "2026-12-09/hikaye_2.jpg",
+     "tasarim": "lacivert-uc-ekran"
+    },
+    {
+     "gorsel": "2026-12-09/hikaye_soru.jpg",
+     "tasarim": "soru-orman",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Bir kadın, başka birinin yanağına dokunulduğunu gördüğünde aynı anda kendi yanağında da dokunuş hissediyor.",
+      "soru": "Bu durumun adı ne?",
+      "siklar": [
+       "Hayalet uzuv",
+       "Ayna-dokunma sinestezisi",
+       "Halüsinasyon",
+       "Aşırı empati (duygusal bulaşma)"
+      ],
+      "dogru": 1,
+      "aciklama": "Ayna-dokunma sinestezisi: Başkasına dokunulduğunu görmek, kişinin kendi dokunma bölgelerini olağandan güçlü uyarır. İlk ayrıntılı vaka 2005'te tanımlandı.",
+      "kaynak": "Blakemore ve ark. (2005, Brain)"
+     },
+     "metin": "Vaka sorusu\n\nBir kadın, başka birinin yanağına dokunulduğunu gördüğünde aynı anda kendi yanağında da dokunuş hissediyor.\n\nÇıkartma sorusu: Bu durumun adı ne?\n\nŞıklar:\nA) Hayalet uzuv\nB) Ayna-dokunma sinestezisi\nC) Halüsinasyon\nD) Aşırı empati (duygusal bulaşma)\n\nDoğru cevap: B) Ayna-dokunma sinestezisi\n\nAçıklama: Ayna-dokunma sinestezisi: Başkasına dokunulduğunu görmek, kişinin kendi dokunma bölgelerini olağandan güçlü uyarır. İlk ayrıntılı vaka 2005'te tanımlandı.\nKaynak: Blakemore ve ark. (2005, Brain)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-08",
    "post": {
