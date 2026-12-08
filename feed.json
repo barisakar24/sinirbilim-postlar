@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-07T18:28:45+03:00",
+ "guncelleme": "2026-12-08T18:33:11+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-08",
+   "post": {
+    "gorsel": "2026-12-08/post.jpg",
+    "baslik": "Amigdala, hangi anıların kalıcı olacağını önceden belirliyor.",
+    "ust_ozet": "112 epilepsi hastasına implante edilen elektrotlardan alınan kayıtlarla yapılan araştırmada, amigdaladaki tek tek nöronların görsel bir imgeyi ilk görme anındaki tepkisinin, o anının sonradan hatırlanıp hatırlanmayacağını önceden gösterdiği bulundu.",
+    "aciklama": "Beyin, gördüğümüz her şeyi neden hatırlamaz, bazı anılar neden silinip gider?\n\nCedars-Sinai liderliğindeki araştırmacılar, epilepsi tedavisi için beynine elektrot yerleştirilmiş 112 hastanın kayıtlarını inceledi. Katılımcılara yüz, hayvan ve manzara gibi tanımadıkları görseller gösterildi, aynı gün sonra bu görselleri hatırlayıp hatırlamadıkları test edildi.\n\nSonuçlar, amigdaladaki belirli nöronların bir görseli ilk gördüğü andaki tepki gücünün, o görselin sonradan hatırlanıp hatırlanmayacağını önceden işaret ettiğini gösterdi; yani amigdala duygusal tepkilerin ötesinde bir tür 'hafıza filtresi' gibi çalışıyor. Bulgular, çalışma içinde iki ayrı veri setinde bağımsız olarak doğrulandı.\n\nAraştırmacılar bu mekanizmanın bozulmasının Alzheimer hastalığı ve temporal lob epilepsisindeki hafıza sorunlarına katkıda bulunabileceğini, amigdalanın gelecekte nöromodülasyon veya hücresel tedavilerle hedeflenebilecek bir bölge olabileceğini belirtiyor.\n\nKaynak: Xiao, J., Daume, J., Salimpour, Y., Kurilenko, N., Mosher, C., Anderson, W. S., Valiante, T. A., Mamelak, A. N., & Rutishauser, U. (2026). Stimulus-specific recruitment of human amygdala neurons predicts episodic memory encoding success. Nature Neuroscience. https://doi.org/10.1038/s41593-026-02493-9\n\n#nörobilim #beyin #psikoloji #hafıza #amigdala",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+    "doi": "10.1038/s41593-026-02493-9"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-08/hikaye_1.jpg",
+     "tasarim": "iki-renk"
+    },
+    {
+     "gorsel": "2026-12-08/hikaye_2.jpg",
+     "tasarim": "bolum-testi"
+    },
+    {
+     "gorsel": "2026-12-08/hikaye_soru.jpg",
+     "tasarim": "soru-minimal",
+     "tur": "soru",
+     "soru_turu": "bilgi",
+     "soru": {
+      "etiket": "BEYİN BİLGİSİ",
+      "metin": "",
+      "soru": "Gece boyunca uyku, yaklaşık kaç dakikalık döngülerle tekrarlanır?",
+      "siklar": [
+       "Yaklaşık 20 dakika",
+       "Yaklaşık 3 saat",
+       "Yaklaşık 90 dakika",
+       "Döngü yoktur"
+      ],
+      "dogru": 2,
+      "aciklama": "Yaklaşık 90 dakika: Hafif uyku, derin uyku ve rüya uykusu bir gecede 4-6 kez sırayla tekrarlanır. Sabaha doğru rüya uykusu uzar.",
+      "kaynak": "Carskadon ve Dement (2011, Principles and Practice of Sleep Medicine)"
+     },
+     "metin": "Beyin bilgisi\n\nÇıkartma sorusu: Gece boyunca uyku, yaklaşık kaç dakikalık döngülerle tekrarlanır?\n\nŞıklar:\nA) Yaklaşık 20 dakika\nB) Yaklaşık 3 saat\nC) Yaklaşık 90 dakika\nD) Döngü yoktur\n\nDoğru cevap: C) Yaklaşık 90 dakika\n\nAçıklama: Yaklaşık 90 dakika: Hafif uyku, derin uyku ve rüya uykusu bir gecede 4-6 kez sırayla tekrarlanır. Sabaha doğru rüya uykusu uzar.\nKaynak: Carskadon ve Dement (2011, Principles and Practice of Sleep Medicine)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-07",
    "post": {
