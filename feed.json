@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-09T00:52:29+03:00",
+ "guncelleme": "2026-12-10T07:01:56+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-10",
+   "post": {
+    "gorsel": "2026-12-10/post.jpg",
+    "baslik": "Ameliyat sonrası adam insan yüzlerinde kedisinin gözlerini görüyor.",
+    "ust_ozet": "Beynin sağ şakak lobundan ameliyatla doku alınan bir hastada, kedisinin yüz özelliklerinin insan yüzlerinde belirmesiyle sonuçlanan nadir bir görsel bozukluk tespit edildi. Vaka, Cortex dergisinde yayımlanan bir rapor ile belgelendi.",
+    "aciklama": "Bir kedinin gözleri insan yüzlerinde belirirse ne olur?\n\nKarl adlı bir hasta, sağ şakak lobundan bir kısmın ameliyatla alınmasının ardından iki yıl önce garip bir deneyim yaşamaya başladı: Kedisi Luna'nın badem şeklindeki göz yuvaları, büyümüş gözbebekleri ve çizgileri, karşılaştığı insanların yüzlerinde beliriyordu. Ameliyat, beyinde kanamaya yol açabilecek damar yumağı türü bir rahatsızlık nedeniyle gerekliydi.\n\nBu durum, önceden görülen görüntülerin daha sonraki algılarda yeniden ortaya çıktığı palinopsia adlı görsel bir bozukluğun bir türü olup, yüz özelliklerinde bozulmaya (prosopometamorphopsia/PMO) yol açıyor. Araştırmacılar, Karl'ın deneyimlerini görselleştirmek için önce basit bir çizim yapıp ardından yapay zeka ile bu çizimi daha gerçekçi bir görüntüye dönüştürdü; Karl ile birlikte bu görselleri defalarca yeniden düzenlediler.\n\nDartmouth'tan Brad Duchaine liderliğindeki ekip, benzer bir vakanın 1986'da bir kadının felç sonrası otobüste gördüğü her yolcunun yüzünde bir köpeğin yüzünü algılamasıyla da belgelendiğini hatırlattı. Araştırmacılar, bu tür görsel bozuklukların bazen yanlışlıkla psikiyatrik rahatsızlık sanılıp antipsikotik ilaç reçete edildiğini de belirtti.\n\nKaynak: Duchaine, B., Mello, A., & Nosker, J. L. (2026). Forty years after poodle-face palinopsia: Human-to-cat and cat-to-human facial feature transfer. Cortex, 205, 496. https://doi.org/10.1016/j.cortex.2026.10.003\n\n#nörobilim #beyin #psikoloji #algı #vakaraporu",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+    "doi": "10.1016/j.cortex.2026.10.003"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-10/hikaye_1.jpg",
+     "tasarim": "sanal-noron"
+    },
+    {
+     "gorsel": "2026-12-10/hikaye_2.jpg",
+     "tasarim": "dort-kart"
+    },
+    {
+     "gorsel": "2026-12-10/hikaye_soru.jpg",
+     "tasarim": "soru-mercan",
+     "tur": "soru",
+     "soru_turu": "arastirma",
+     "soru": {
+      "etiket": "ARAŞTIRMA SORUSU",
+      "metin": "Kardeş sıçanların bir kısmı oyuncaklı, kalabalık kafeslerde; ötekiler tek başına sade kafeslerde büyütüldü.",
+      "soru": "Zengin kafestekilerin beyin kabuğu nasıl çıktı?",
+      "siklar": [
+       "Daha ince",
+       "Daha kalın",
+       "Farksız",
+       "Daha hafif"
+      ],
+      "dogru": 1,
+      "aciklama": "Daha kalın çıktı. Deneyimin beynin yalnız işleyişini değil yapısını da değiştirdiğinin ilk kanıtlarındandı.",
+      "kaynak": "Diamond, Krech ve Rosenzweig (1964, Journal of Comparative Neurology)"
+     },
+     "metin": "Araştırma sorusu\n\nKardeş sıçanların bir kısmı oyuncaklı, kalabalık kafeslerde; ötekiler tek başına sade kafeslerde büyütüldü.\n\nÇıkartma sorusu: Zengin kafestekilerin beyin kabuğu nasıl çıktı?\n\nŞıklar:\nA) Daha ince\nB) Daha kalın\nC) Farksız\nD) Daha hafif\n\nDoğru cevap: B) Daha kalın\n\nAçıklama: Daha kalın çıktı. Deneyimin beynin yalnız işleyişini değil yapısını da değiştirdiğinin ilk kanıtlarındandı.\nKaynak: Diamond, Krech ve Rosenzweig (1964, Journal of Comparative Neurology)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-09",
    "post": {
