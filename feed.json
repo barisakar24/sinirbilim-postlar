@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-10T07:01:56+03:00",
+ "guncelleme": "2026-12-11T06:58:41+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-11",
+   "post": {
+    "gorsel": "2026-12-11/post.jpg",
+    "baslik": "Yirmi dakikalık egzersiz uykusuzluğun hafıza kaybını önleyebiliyor.",
+    "ust_ozet": "30 saat uyumayan 54 yetişkin üzerinde yapılan araştırmada, 20 dakikalık egzersiz ya da 90 dakikalık şekerleme yapanların hafıza testlerinde hiçbir şey yapmayanlara göre yaklaşık yüzde 22 daha iyi sonuç aldığı belirlendi.",
+    "aciklama": "Uykusuz kalınca hafızayı korumak için şekerleme mi, yoksa egzersiz mi daha etkili?\n\nMcGill Üniversitesi'nden araştırmacılar, 54 sağlıklı genç yetişkini laboratuvar gözetiminde 30 saat uyanık tuttu. Katılımcılar üç gruba ayrıldı: biri 20 dakika bisiklet sürdü, biri 90 dakika şekerleme yaptı, üçüncü grup ise hiçbir şey yapmadı.\n\nTüm katılımcılara ardından bir dizi görsel gösterildi ve üç gün sonra bu görselleri ne kadar hatırladıkları test edildi. Egzersiz yapan ve şekerleme yapan gruplar, kontrol grubuna göre belirgin şekilde daha fazla görsel hatırladı; her iki grup da yaklaşık yüzde 22 daha yüksek puan aldı.\n\nBeyin aktivitesi kayıtları, egzersiz ve şekerlemenin benzer hafıza faydası sağlasa da farklı mekanizmalarla çalıştığını gösterdi; şekerleme beynin yeni bilgi işleme kapasitesini onarırken, egzersiz mevcut kaynakların daha verimli kullanılmasını sağladı. Araştırmacılar, fiziksel aktivitenin yeterli uykunun yerini tutmadığını ancak kısa bir egzersizin uyku kısıtlı durumlarda hafızayı korumaya yardımcı olabileceğini vurguladı.\n\nKaynak: Lotlikar, M. S., Ayotte, B., Choi, A., Seo, F., Robertson, E. M., Dal Maso, F., & Roig, M. (2026). Protecting episodic memory after sleep loss: Similar benefits of exercise and naps via distinct neural contributions. Proceedings of the National Academy of Sciences, 123(32). https://doi.org/10.1073/pnas.2528246123\n\n#nörobilim #beyin #psikoloji #egzersiz #uyku",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+    "doi": "10.1073/pnas.2528246123"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-11/hikaye_1.jpg",
+     "tasarim": "krem-liste"
+    },
+    {
+     "gorsel": "2026-12-11/hikaye_2.jpg",
+     "tasarim": "ilk-bolum"
+    },
+    {
+     "gorsel": "2026-12-11/hikaye_soru.jpg",
+     "tasarim": "soru-fildisi",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Elif her rakamı kendi renginde görüyor: 5 hep kırmızı, 7 hep sarı. Yıllar sonra yeniden sorulduğunda da aynı renkleri söylüyor.",
+      "soru": "Bu durumun adı ne?",
+      "siklar": [
+       "Renk körlüğü",
+       "Halüsinasyon",
+       "Fotoğrafik bellek",
+       "Sinestezi (duyu karışması)"
+      ],
+      "dogru": 3,
+      "aciklama": "Sinestezi: Bir harf, rakam ya da ses otomatik olarak başka bir deneyimi de (renk gibi) tetikler. Bir taramada yaklaşık her 23 kişiden birinde bir tür sinestezi bulundu.",
+      "kaynak": "Simner ve ark. (2006, Perception)"
+     },
+     "metin": "Vaka sorusu\n\nElif her rakamı kendi renginde görüyor: 5 hep kırmızı, 7 hep sarı. Yıllar sonra yeniden sorulduğunda da aynı renkleri söylüyor.\n\nÇıkartma sorusu: Bu durumun adı ne?\n\nŞıklar:\nA) Renk körlüğü\nB) Halüsinasyon\nC) Fotoğrafik bellek\nD) Sinestezi (duyu karışması)\n\nDoğru cevap: D) Sinestezi (duyu karışması)\n\nAçıklama: Sinestezi: Bir harf, rakam ya da ses otomatik olarak başka bir deneyimi de (renk gibi) tetikler. Bir taramada yaklaşık her 23 kişiden birinde bir tür sinestezi bulundu.\nKaynak: Simner ve ark. (2006, Perception)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-10",
    "post": {
