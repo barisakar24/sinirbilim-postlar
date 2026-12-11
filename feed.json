@@ -1,6 +1,46 @@
 {
- "guncelleme": "2026-12-11T06:58:41+03:00",
+ "guncelleme": "2026-12-12T00:29:32+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-12",
+   "post": {
+    "gorsel": "2026-12-12/post.jpg",
+    "baslik": "Haftada bir yemek pişirmek demans riskini azaltıyor.",
+    "ust_ozet": "Japonya'da 65 yaş üstü 10.978 kişiyle yapılan 6 yıllık araştırmada, haftada en az bir kez yemek pişirenlerde demans riski %23-27 daha düşük bulundu; pişirme becerisi sınırlı olanlarda bu oran %67'ye ulaştı.",
+    "aciklama": "Mutfakta geçirilen birkaç dakika, yaşlılıkta beyni koruyabilir mi?\n\nJaponya'da 65 yaş ve üzeri 10.978 kişiyle yürütülen geniş çaplı bir araştırmada, katılımcıların yemek pişirme sıklığı ve becerileri altı yıl boyunca takip edildi; bu süre sonunda 1.195 kişide demans gelişti.\n\nSonuçlara göre haftada en az bir kez evde yemek pişiren erkeklerde demans riski %23, kadınlarda ise %27 daha düşük çıktı; ancak en çarpıcı bulgu, pişirme konusunda deneyimsiz olup yine de haftada bir yemek yapanlarda görüldü. Bu grupta risk, daha seyrek pişirenlere kıyasla %67'ye varan oranda azaldı.\n\nAraştırmacılar, yemek yapmanın sadece beslenme değil; planlama, malzeme ölçme, talimatları hatırlama ve hareketleri koordine etme gibi zihinsel ve fiziksel görevler barındırdığını belirtiyor. Çalışma gözlemsel olduğu için yemek pişirmenin demansı doğrudan önlediği söylenemez, ancak bulgular yaşlıların mutfakta aktif kalmasının önemine işaret ediyor.\n\nKaynak: Tani, Y., Fujiwara, T., & Kondo, K. (2026). Home cooking, cooking skills and dementia requiring long-term care: a population-based cohort study in Japan. Journal of Epidemiology and Community Health, 80(7), 512. https://doi.org/10.1136/jech-2025-225139\n\n#nörobilim #beyin #psikoloji #demans #sağlıklıyaşlanma",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+    "doi": "10.1136/jech-2025-225139"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-12/hikaye_1.jpg",
+     "tasarim": "beyin-avi"
+    },
+    {
+     "gorsel": "2026-12-12/hikaye_2.jpg",
+     "tasarim": "kapak-galeri"
+    },
+    {
+     "gorsel": "2026-12-12/hikaye_soru.jpg",
+     "tasarim": "soru-gece",
+     "tur": "soru",
+     "soru_turu": "dogru_yanlis",
+     "soru": {
+      "etiket": "DOĞRU MU, YANLIŞ MI?",
+      "metin": "Doğumdan yalnızca birkaç gün sonra bebekler annelerinin sesini yabancı bir kadının sesinden ayırt eder.",
+      "soru": "Doğru mu, yanlış mı?",
+      "siklar": [
+       "Doğru",
+       "Yanlış"
+      ],
+      "dogru": 0,
+      "aciklama": "Doğru. Üç günlükten küçük bebekler, emzik emme hızını ayarlayarak annelerinin sesini dinlemeyi seçti; ses daha anne karnında tanınmaya başlıyor.",
+      "kaynak": "DeCasper ve Fifer (1980, Science)"
+     },
+     "metin": "Doğru mu, yanlış mı?\n\nDoğumdan yalnızca birkaç gün sonra bebekler annelerinin sesini yabancı bir kadının sesinden ayırt eder.\n\nÇıkartma sorusu: Doğru mu, yanlış mı?\n\nŞıklar:\nA) Doğru\nB) Yanlış\n\nDoğru cevap: A) Doğru\n\nAçıklama: Doğru. Üç günlükten küçük bebekler, emzik emme hızını ayarlayarak annelerinin sesini dinlemeyi seçti; ses daha anne karnında tanınmaya başlıyor.\nKaynak: DeCasper ve Fifer (1980, Science)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-11",
    "post": {
