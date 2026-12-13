@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-12T00:29:32+03:00",
+ "guncelleme": "2026-12-13T06:57:55+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-13",
+   "post": {
+    "gorsel": "2026-12-13/post.jpg",
+    "baslik": "Fazla kiloyla demans teşhisi alanlar daha uzun yaşayabiliyor.",
+    "ust_ozet": "4.523 kişiyi 1998-2022 arasında izleyen araştırmaya göre, demans tanısı aldığında fazla kilolu ya da obez olanların ölüm riski normal kilolulara göre %27'ye kadar daha düşük bulundu.",
+    "aciklama": "Demans teşhisi konan biri için fazla kilo, kötü bir haber mi yoksa gizli bir avantaj mı?\n\nABD'de Health and Retirement Study kapsamında, demans tanısı almayan ancak çalışma süresince (1998-2022) hastalığa yakalanan 4.523 kişinin verileri incelendi. Araştırmacılar katılımcıların tanı öncesi kilo değişimlerini, tanı anındaki kilo durumlarını ve sonrasındaki yaşam sürelerini yıllar içinde takip ederek yeniden oluşturdu.\n\nSonuçlara göre, tanı anında fazla kilolu ya da obez olan kişilerin ölüm riski, normal kilolu olanlara kıyasla belirgin biçimde daha düşüktü; bu fark demografik özellikler, sigara kullanımı ve diğer kronik hastalıklar hesaba katıldığında da geçerliliğini korudu. Araştırmacılar, bu sonucun istatistiksel önyargılardan (örneğin tanı öncesi kilo kaybının etkisinden ya da 'hayatta kalan' etkisinden) kaynaklanıp kaynaklanmadığını da test etti ve bu önyargıların bulguyu açıklamadığını belirtti.\n\nBilim insanları, fazla enerji ve kas rezervlerinin, demans ilerledikçe ortaya çıkan iştahsızlık ve beslenme güçlüklerine karşı vücuda tampon sağlayabileceğini düşünüyor; ancak bu mekanizma henüz kanıtlanmış değil. Araştırmacılar, kilo almanın tavsiye edilmediğini, ancak tanı anındaki kilonun hastalığın seyrini öngörmede yararlı bir işaret olabileceğini vurguluyor.\n\nKaynak: Chang, V. W., Hayes-Larson, E., Zheng, H., & Zhang, Y. S. (2026). Body mass index and mortality in incident dementia. Journal of Alzheimer's Disease, 114(3), 1085. https://doi.org/10.1177/13872877261491694\n\n#nörobilim #beyin #psikoloji #demans #alzheimer",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+    "doi": "10.1177/13872877261491694"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-13/hikaye_1.jpg",
+     "tasarim": "ders-notu"
+    },
+    {
+     "gorsel": "2026-12-13/hikaye_2.jpg",
+     "tasarim": "akis"
+    },
+    {
+     "gorsel": "2026-12-13/hikaye_soru.jpg",
+     "tasarim": "soru-lab",
+     "tur": "soru",
+     "soru_turu": "bolge",
+     "soru": {
+      "etiket": "BEYİN HARİTASI",
+      "metin": "",
+      "soru": "Yeni yaşanan olayları kalıcı anıya dönüştüren, denizatına benzeyen yapı hangisi?",
+      "siklar": [
+       "Amigdala",
+       "Hipokampus",
+       "Beyincik",
+       "Talamus"
+      ],
+      "dogru": 1,
+      "aciklama": "Hipokampus. İki yandaki hipokampusu alınan hasta H.M. eski anılarını hatırladı ama yeni anı oluşturamadı.",
+      "kaynak": "Scoville ve Milner (1957, Journal of Neurology, Neurosurgery and Psychiatry)"
+     },
+     "metin": "Beyin haritası\n\nÇıkartma sorusu: Yeni yaşanan olayları kalıcı anıya dönüştüren, denizatına benzeyen yapı hangisi?\n\nŞıklar:\nA) Amigdala\nB) Hipokampus\nC) Beyincik\nD) Talamus\n\nDoğru cevap: B) Hipokampus\n\nAçıklama: Hipokampus. İki yandaki hipokampusu alınan hasta H.M. eski anılarını hatırladı ama yeni anı oluşturamadı.\nKaynak: Scoville ve Milner (1957, Journal of Neurology, Neurosurgery and Psychiatry)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-12",
    "post": {
