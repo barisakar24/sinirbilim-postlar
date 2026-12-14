@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-14T06:58:19+03:00",
+ "guncelleme": "2026-12-15T00:42:25+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-15",
+   "post": {
+    "gorsel": "2026-12-15/post.jpg",
+    "baslik": "Ölü NFL oyuncularının yüzde 75'inde beyin hastalığı bulundu.",
+    "ust_ozet": "Boston Üniversitesi liderliğindeki araştırma, 2,362 ölü NFL oyuncusunun verilerini inceleyerek kronik travmatik ensefalopati (CTE) görülme oranını %74,5 olarak tahmin etti; bu oran toplumda %1'in altında.",
+    "aciklama": "Amerikan futbolu oyuncuları neden bu kadar yüksek oranda beyin hastalığına yakalanıyor?\n\nBoston Üniversitesi, Mass General Brigham ve Concussion & CTE Foundation araştırmacıları, 2,362 ölü NFL oyuncusunun kayıtlarını inceledi. Bunlardan 387'sinin beyni bilimsel incelemeye bağışlanmıştı ve bunların %94'ünde CTE belirtisi saptandı.\n\nAncak araştırmacılar, bilişsel sorun yaşayan oyuncuların ailelerinin beyin bağışlama olasılığının beş kat daha fazla olduğunu fark etti; bu durum sonuçları çarpıtıyordu. Bu seçim yanlılığını düzelttiklerinde, tüm NFL oyuncuları için tahmini CTE oranını %74,5 olarak hesapladılar.\n\nKarşılaştırma için, toplum beyin bankalarına bağışlanan binlerce beyinde bu oran yüzde 1'in altında kalıyor. Araştırmacılar, NFL oyuncularının genel popülasyona göre dört kat daha fazla demans geliştirdiğini de belirtiyor.\n\nKaynak: Gallini, J., Alosco, M. L., Abdolmohammadi, B., Weuve, J., McKee, A. C., Stein, T. D., Stern, R. A., Daneshvar, D. H., Mez, J., Nowinski, C., & Tripodis, Y. (2026). Bias-adjusted prevalence of chronic traumatic encephalopathy among deceased National Football League players. JAMA Network Open, 9(10), e2640884. https://doi.org/10.1001/jamanetworkopen.2026.40884\n\n#nörobilim #beyin #psikoloji #CTE #amerikanfutbolu",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
+    "doi": "10.1001/jamanetworkopen.2026.40884"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-15/hikaye_1.jpg",
+     "tasarim": "akis"
+    },
+    {
+     "gorsel": "2026-12-15/hikaye_2.jpg",
+     "tasarim": "krem-liste"
+    },
+    {
+     "gorsel": "2026-12-15/hikaye_soru.jpg",
+     "tasarim": "soru-fildisi",
+     "tur": "soru",
+     "soru_turu": "bilgi",
+     "soru": {
+      "etiket": "BEYİN BİLGİSİ",
+      "metin": "Yeni doğan bir bebeğin beyni, ilk doğum gününe kadar baş döndürücü bir hızla büyür.",
+      "soru": "İlk yılda beynin hacmi ne kadar artar?",
+      "siklar": [
+       "%10 kadar artar",
+       "İki katına çıkar",
+       "%25 kadar artar",
+       "Yaklaşık on katına çıkar"
+      ],
+      "dogru": 1,
+      "aciklama": "Toplam hacim ilk yılda yaklaşık %101 artıyor, yani ikiye katlanıyor; ikinci yılda artış yalnızca %15. En hızlı büyüyen parçalardan biri beyincik: %240.",
+      "kaynak": "Knickmeyer ve ark. (2008, Journal of Neuroscience)"
+     },
+     "metin": "Beyin bilgisi\n\nYeni doğan bir bebeğin beyni, ilk doğum gününe kadar baş döndürücü bir hızla büyür.\n\nÇıkartma sorusu: İlk yılda beynin hacmi ne kadar artar?\n\nŞıklar:\nA) %10 kadar artar\nB) İki katına çıkar\nC) %25 kadar artar\nD) Yaklaşık on katına çıkar\n\nDoğru cevap: B) İki katına çıkar\n\nAçıklama: Toplam hacim ilk yılda yaklaşık %101 artıyor, yani ikiye katlanıyor; ikinci yılda artış yalnızca %15. En hızlı büyüyen parçalardan biri beyincik: %240.\nKaynak: Knickmeyer ve ark. (2008, Journal of Neuroscience)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-14",
    "post": {
