@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-13T06:57:55+03:00",
+ "guncelleme": "2026-12-14T06:58:19+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-14",
+   "post": {
+    "gorsel": "2026-12-14/post.jpg",
+    "baslik": "Tıkalı şah damarını açmak hafızayı düzeltmiyor.",
+    "ust_ozet": "CREST-H çalışmasında 291 asemptomatik karotis darlığı hastası incelendi; tıkanıklığı açan stent/cerrahi ile sadece ilaç tedavisi karşılaştırıldığında, bir yıl sonunda bilişsel iyileşme açısından fark bulunamadı.",
+    "aciklama": "Tıkalı şah damarını açmak, zihinsel gerilemeyi geri döndürür mü?\n\nCREST-H adlı araştırmada, henüz inme geçirmemiş ama şah damarlarında yüzde 70 ve üzeri daralma olan 291 hasta iki gruba ayrıldı: bir gruba sadece ilaç tedavisi verildi, diğerine ise stent veya cerrahi ile damar açıklığı yeniden sağlandı. Katılımcıların bilişsel yetenekleri ve beyin kan akışı, çalışmanın başında ve bir yıl sonra tekrar ölçüldü.\n\nSonuçlar şaşırtıcıydı: her iki grupta da bilişsel test puanları hafifçe yükseldi, ancak damarı açılan hastalar, sadece ilaç kullananlara kıyasla ekstra bir zihinsel iyileşme göstermedi. Araştırmacılar hayvan deneylerinden ve vaka raporlarından umutlanmışlardı, fakat rastgele kontrollü bir klinik deneyde bu beklenti doğrulanmadı.\n\nBulgular, stent uygulamasının inme riskini azaltmada hâlâ değerli olduğunu ama bilişsel gerilemeyi tersine çevirmek için bir çözüm olmadığını gösteriyor. Araştırmacılara göre asıl önemli olan, şah damarı tıkanıklığının baştan önlenmesi.\n\nKaynak: Marshall, R. S., Lazar, R. M., Meschia, J. F., Huston, J., Edwards, L. J., Brott, T. G., Lal, B. K., Howard, G., Mena-Hurtado, C., Heck, D., Sangha, N., Lanzino, G., Kashyap, V. S., Aronow, H. D., Sharafuddin, M., Voeks, J., Zhang, Y., Slane, K., & Liebeskind, D. S. (2026). Revascularization in asymptomatic carotid artery stenosis with hemodynamic impairment and cognitive outcomes. JAMA, 336(16), 1416. https://doi.org/10.1001/jama.2026.13384\n\n#nörobilim #beyin #psikoloji #sağlık #inme",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+    "doi": "10.1001/jama.2026.13384"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-14/hikaye_1.jpg",
+     "tasarim": "dort-kart"
+    },
+    {
+     "gorsel": "2026-12-14/hikaye_2.jpg",
+     "tasarim": "beyin-avi"
+    },
+    {
+     "gorsel": "2026-12-14/hikaye_soru.jpg",
+     "tasarim": "soru-mercan",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Nermin Hanım inmeden sonra akıcı konuşuyor, kusursuz yazıyor. Ama birkaç dakika önce kendi yazdığı notu okuyamıyor; harfleri tek tek söküyor.",
+      "soru": "Bu tablonun adı ne?",
+      "siklar": [
+       "Doğuştan okuma güçlüğü (disleksi)",
+       "Unutkanlık (amnezi)",
+       "Yazıp okuyamama (saf aleksi)",
+       "Göz tembelliği"
+      ],
+      "dogru": 2,
+      "aciklama": "Saf aleksi: Gözden gelen bilgi beynin dil bölgelerine ulaşamaz; kişi yazabilir ama okuyamaz. İlk tarif Fransız nörolog Dejerine'den (1892).",
+      "kaynak": "Dejerine (1892)"
+     },
+     "metin": "Vaka sorusu\n\nNermin Hanım inmeden sonra akıcı konuşuyor, kusursuz yazıyor. Ama birkaç dakika önce kendi yazdığı notu okuyamıyor; harfleri tek tek söküyor.\n\nÇıkartma sorusu: Bu tablonun adı ne?\n\nŞıklar:\nA) Doğuştan okuma güçlüğü (disleksi)\nB) Unutkanlık (amnezi)\nC) Yazıp okuyamama (saf aleksi)\nD) Göz tembelliği\n\nDoğru cevap: C) Yazıp okuyamama (saf aleksi)\n\nAçıklama: Saf aleksi: Gözden gelen bilgi beynin dil bölgelerine ulaşamaz; kişi yazabilir ama okuyamaz. İlk tarif Fransız nörolog Dejerine'den (1892).\nKaynak: Dejerine (1892)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-13",
    "post": {
