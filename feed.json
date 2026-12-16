@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-15T00:42:25+03:00",
+ "guncelleme": "2026-12-16T03:26:17+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-16",
+   "post": {
+    "gorsel": "2026-12-16/post.jpg",
+    "baslik": "Bazı çocukların matematikte zorlanma nedeni ortaya çıktı.",
+    "ust_ozet": "Texas A&M Üniversitesi'nden Dr. Daniel Hajovsky ve ekibi, 122 farklı bilişsel test bataryasını inceleyerek matematik başarısını en güçlü şekilde yordayan iki yeteneği belirledi: kavrama bilgisi ve akıcı akıl yürütme.",
+    "aciklama": "Bazı çocuklar neden matematikte diğerlerinden daha çok zorlanıyor?\n\nTexas A&M Üniversitesi'nden Dr. Daniel Hajovsky ve ekibi, çocuklarda kullanılan 122 farklı standart zeka ve akademik test bataryasının sonuçlarını bir araya getirerek dev bir meta-analiz gerçekleştirdi. Araştırmacılar, Wechsler gibi yaygın testlerden elde edilen verileri karşılaştırarak hangi bilişsel becerilerin matematik performansıyla en güçlü ilişkiye sahip olduğunu belirlemeye çalıştı.\n\nSonuçlar, kelime dağarcığı ve dil becerilerini içeren 'kavrama bilgisi' ile mantıksal çıkarım ve örüntü tanımayı kapsayan 'akıcı akıl yürütme' yeteneklerinin matematik başarısının en tutarlı yordayıcıları olduğunu gösterdi. Buna ek olarak, sayıların birbiriyle ilişkisini anlamayı ifade eden 'sayı duyusu' da matematik becerileri için en az bu bilişsel yetenekler kadar önemli bulundu.\n\nHajovsky, bu bulguların öğretmenlere yalnızca test puanlarına değil, öğrencilerin yaptığı hata türlerine bakarak sorunun dilsel mi, akıl yürütmeyle mi yoksa işlem hızıyla mı ilgili olduğunu belirleme imkanı sunabileceğini belirtti.\n\nKaynak: Niileksela, C. R., Hajovsky, D. B., Cocar-Montenegro, F. P., Schneider, W. J., Flanagan, D. P., & Alfonso, V. C. (2026). Cognitive–mathematics relations: A meta-analysis of norm-referenced standardized test batteries. Journal of Intelligence, 14(7), 142. https://doi.org/10.3390/jintelligence14070142\n\n#nörobilim #beyin #psikoloji #matematik #eğitim",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+    "doi": "10.3390/jintelligence14070142"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-16/hikaye_1.jpg",
+     "tasarim": "kapak-galeri"
+    },
+    {
+     "gorsel": "2026-12-16/hikaye_2.jpg",
+     "tasarim": "gece-lab"
+    },
+    {
+     "gorsel": "2026-12-16/hikaye_soru.jpg",
+     "tasarim": "soru-gece",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "1953'te nöbetlerini durdurmak için beyninin iki yanından birer parça alınan genç bir adam çocukluğunu hatırlıyor. Ama yarım saat önce tanıştığı kişiyi hiç görmemiş gibi karşılıyor.",
+      "soru": "Ameliyatla neyi kaybetti?",
+      "siklar": [
+       "Yürüme ve denge yeteneğini",
+       "Yeni anı oluşturmayı",
+       "Konuşma yeteneğini",
+       "Yüzleri tanımayı"
+      ],
+      "dogru": 1,
+      "aciklama": "Hasta H.M.'nin (Henry Molaison) iki yandaki hipokampusu alındı; yeni olayları kalıcı anıya dönüştüremedi. Onun sayesinde hafızanın beyinde belirli yapılara bağlı olduğu anlaşıldı.",
+      "kaynak": "Scoville ve Milner (1957, Journal of Neurology, Neurosurgery and Psychiatry)"
+     },
+     "metin": "Vaka sorusu\n\n1953'te nöbetlerini durdurmak için beyninin iki yanından birer parça alınan genç bir adam çocukluğunu hatırlıyor. Ama yarım saat önce tanıştığı kişiyi hiç görmemiş gibi karşılıyor.\n\nÇıkartma sorusu: Ameliyatla neyi kaybetti?\n\nŞıklar:\nA) Yürüme ve denge yeteneğini\nB) Yeni anı oluşturmayı\nC) Konuşma yeteneğini\nD) Yüzleri tanımayı\n\nDoğru cevap: B) Yeni anı oluşturmayı\n\nAçıklama: Hasta H.M.'nin (Henry Molaison) iki yandaki hipokampusu alındı; yeni olayları kalıcı anıya dönüştüremedi. Onun sayesinde hafızanın beyinde belirli yapılara bağlı olduğu anlaşıldı.\nKaynak: Scoville ve Milner (1957, Journal of Neurology, Neurosurgery and Psychiatry)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-15",
    "post": {
