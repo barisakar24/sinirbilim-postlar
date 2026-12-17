@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-16T03:26:17+03:00",
+ "guncelleme": "2026-12-17T06:58:10+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-17",
+   "post": {
+    "gorsel": "2026-12-17/post.jpg",
+    "baslik": "Beyin uyarımının sırrı zamanlamada gizli olabilir.",
+    "ust_ozet": "36 epilepsi hastasında 320 oturumda yapılan 10.000'den fazla beyin uyarımı incelendi; uyarım öncesi beyin aktivitesine bakılarak yanıt değişkenliği %24'e kadar azaltılabildi.",
+    "aciklama": "Aynı noktaya, aynı ayarlarla uyarım verildiğinde beyin neden her seferinde farklı tepki veriyor?\n\nAraştırmacılar, epilepsi nedeniyle beyinlerine elektrot yerleştirilmiş 36 hastadan elde edilen veriyi inceledi; toplam 320 oturumda yapılan 10.000'den fazla uyarımı, hem kafatası içinden (SEEG) hem kafa derisinden (hd-EEG) kaydedilen sinyallerle eşleştirdiler.\n\nHer uyarımdan önce kaydedilen beyin aktivitesi 125 farklı ölçütle incelendi; tek bir bölgeye bakmak yerine beynin geneline bakmanın, özellikle duyusal, hareket ve görme ağları hedeflendiğinde yanıtı çok daha iyi tahmin ettiği görüldü.\n\nUyarımlar, belirli aktivite örüntülerinin görüldüğü anlarda verildiğinde yanıt değişkenliği yüzde 24'e kadar azaldı; bu da doğru zamanlamanın, beyin uyarım tedavilerini gelecekte daha tutarlı hale getirebileceğine işaret ediyor.\n\nKaynak: Rabuffo, G., Angiolelli, M., Fukai, T., Deco, G., Sorrentino, P., & Momi, D. (2026). Pre-stimulus brain states predict and control variability in stimulation responses. Brain Stimulation, 19(4), 103118. https://doi.org/10.1016/j.brs.2026.103118\n\n#nörobilim #beyin #psikoloji #epilepsi #eeg",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+    "doi": "10.1016/j.brs.2026.103118"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-17/hikaye_1.jpg",
+     "tasarim": "iki-renk"
+    },
+    {
+     "gorsel": "2026-12-17/hikaye_2.jpg",
+     "tasarim": "ders-notu"
+    },
+    {
+     "gorsel": "2026-12-17/hikaye_soru.jpg",
+     "tasarim": "soru-lab",
+     "tur": "soru",
+     "soru_turu": "arastirma",
+     "soru": {
+      "etiket": "ARAŞTIRMA SORUSU",
+      "metin": "Gönüllüler istedikleri an bileklerini büktü ve bunu isteme anını bir saatte işaretledi; bu sırada beyin dalgaları kaydedildi.",
+      "soru": "Beyindeki hazırlık sinyali ne zaman başladı?",
+      "siklar": [
+       "İsteği fark etmeden önce",
+       "İsteği fark ettikten sonra",
+       "Hareketle aynı anda",
+       "Hiç sinyal görülmedi"
+      ],
+      "dogru": 0,
+      "aciklama": "Hazırlık sinyali, bildirilen istek anından ortalama 350 milisaniye kadar önce başladı. Bunun özgür irade için ne anlama geldiği hâlâ tartışılıyor.",
+      "kaynak": "Libet ve ark. (1983, Brain)"
+     },
+     "metin": "Araştırma sorusu\n\nGönüllüler istedikleri an bileklerini büktü ve bunu isteme anını bir saatte işaretledi; bu sırada beyin dalgaları kaydedildi.\n\nÇıkartma sorusu: Beyindeki hazırlık sinyali ne zaman başladı?\n\nŞıklar:\nA) İsteği fark etmeden önce\nB) İsteği fark ettikten sonra\nC) Hareketle aynı anda\nD) Hiç sinyal görülmedi\n\nDoğru cevap: A) İsteği fark etmeden önce\n\nAçıklama: Hazırlık sinyali, bildirilen istek anından ortalama 350 milisaniye kadar önce başladı. Bunun özgür irade için ne anlama geldiği hâlâ tartışılıyor.\nKaynak: Libet ve ark. (1983, Brain)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-16",
    "post": {
