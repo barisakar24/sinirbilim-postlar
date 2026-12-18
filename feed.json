@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-17T21:20:46+03:00",
+ "guncelleme": "2026-12-18T06:58:18+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-18",
+   "post": {
+    "gorsel": "2026-12-18/post.jpg",
+    "baslik": "Kaslara gizlenen mıknatıslar protez elde doğal his uyandırdı.",
+    "ust_ozet": "İtalyan araştırmacılar, kol kaslarına yerleştirilen minik mıknatıslarla protez elin hareket hissini geri kazandıran bir arayüz geliştirdi; sistem 34 yaşında bir hastada altı hafta boyunca test edildi.",
+    "aciklama": "Ampute bir kol, bir protez elin açılıp kapandığını gerçekten 'hissedebilir mi'?\n\nİtalya'daki Sant'Anna Yüksek Lisansüstü Okulu'ndan araştırmacılar, kalan kol kaslarına implante edilen minik mıknatıslarla titreşim üreten 'miyokinetik kinestetik arayüz' (MKkI) adlı bir sistem geliştirdi; bu mıknatıslar deriyi değil doğrudan kasları uyararak doğal hareket hissi oluşturuyor. Sistem, Prensilia şirketinin geliştirdiği Mia Hand adlı robotik elle birleştirildi ve 34 yaşındaki İtalyan bir hastada altı hafta süren bir denemeyle test edildi; denemede hastanın elin açılıp kapanmasını koordineli ve doğal bir his olarak algıladığı görüldü.\n\nAraştırmacılar bulgularını, Cleveland Clinic'te sinir yönlendirme ameliyatı ve robotik kombinasyonuyla çalışan tamamen farklı bir sistemle karşılaştırdı; iki farklı teknoloji, kasların derin titreşimle uyarılması sonucunda şaşırtıcı biçimde benzer sonuçlar verdi. Katılımcılar ayrı parmak sinyalleri yerine koordineli el hareketleri hissetti ve bazı duyusal bilgilerin bilinçli farkındalık olmadan algılandığı belirlendi.\n\nAraştırmacılar, bu ortak bulguların beynin kas hareketi bilgisini önceden düşünülenden daha koordineli ve bilinçaltı bir şekilde organize ettiğine işaret ettiğini söylüyor. Ekip şimdi kalıcı bir implant geliştirmeyi ve mıknatısların konumunu izleyerek protezi kontrol etmeyi hedefliyor.\n\nKaynak: Masiero, F., Gentile, M., Gherardini, M., La Frazia, E., Moore, C. H., Kilic, B., Ianniciello, V., Reho, R., Mori, T., Paggetti, F., Andreani, L., Whitton, S. A., Marasco, P. D., & Cipriani, C. (2026). Coordinated hand movement sensation revealed through an implanted magnetic prosthetic kinesthetic interface. Science Advances, 12(26). https://doi.org/10.1126/sciadv.adx5046\nGörseldeki bölge için kaynak: Makin ve ark. (2020). Brain (re)organisation following amputation: Implications for phantom limb pain. NeuroImage. https://doi.org/10.1016/j.neuroimage.2020.116943\n\n#nörobilim #beyin #psikoloji #protez #biyomekanik",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+    "doi": "10.1126/sciadv.adx5046"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-18/hikaye_1.jpg",
+     "tasarim": "minimal"
+    },
+    {
+     "gorsel": "2026-12-18/hikaye_2.jpg",
+     "tasarim": "lacivert-uc-ekran"
+    },
+    {
+     "gorsel": "2026-12-18/hikaye_soru.jpg",
+     "tasarim": "soru-murdum",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Ağır depresyon yaşayan bir kadın, aslında öldüğünü, kanının ve iç organlarının artık olmadığını ısrarla söylüyor.",
+      "soru": "Bu sanrının adı ne?",
+      "siklar": [
+       "Cotard sendromu (ölüm sanrısı)",
+       "Capgras sendromu (sahtekâr sanrısı)",
+       "Hastalık hastalığı (hipokondri)",
+       "Uyku felci"
+      ],
+      "dogru": 0,
+      "aciklama": "Cotard sendromu: Kişi öldüğüne ya da organlarının yok olduğuna inanır; çoğu kez ağır depresyonla birlikte görülür. Adını 1880'de tanımlayan Fransız nörolog Jules Cotard'dan alır.",
+      "kaynak": "Cotard (1880); Berrios ve Luque (1995, Acta Psychiatrica Scandinavica)"
+     },
+     "metin": "Vaka sorusu\n\nAğır depresyon yaşayan bir kadın, aslında öldüğünü, kanının ve iç organlarının artık olmadığını ısrarla söylüyor.\n\nÇıkartma sorusu: Bu sanrının adı ne?\n\nŞıklar:\nA) Cotard sendromu (ölüm sanrısı)\nB) Capgras sendromu (sahtekâr sanrısı)\nC) Hastalık hastalığı (hipokondri)\nD) Uyku felci\n\nDoğru cevap: A) Cotard sendromu (ölüm sanrısı)\n\nAçıklama: Cotard sendromu: Kişi öldüğüne ya da organlarının yok olduğuna inanır; çoğu kez ağır depresyonla birlikte görülür. Adını 1880'de tanımlayan Fransız nörolog Jules Cotard'dan alır.\nKaynak: Cotard (1880); Berrios ve Luque (1995, Acta Psychiatrica Scandinavica)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-17",
    "post": {
