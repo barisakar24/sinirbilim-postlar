@@ -1,6 +1,46 @@
 {
- "guncelleme": "2026-12-18T06:58:18+03:00",
+ "guncelleme": "2026-12-19T06:58:51+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-19",
+   "post": {
+    "gorsel": "2026-12-19/post.jpg",
+    "baslik": "Ses tonu beynin ve vücudun yaşını ele veriyor.",
+    "ust_ozet": "5 Latin Amerika ülkesinden 2.928 İspanyolca konuşan katılımcıyla yapılan araştırmada, konuşma özelliklerinden yapay zeka ile hesaplanan 'konuşma yaşı' ile beyin yaşlanması, epigenetik yaşlanma ve demans belirtileri arasında bağlantı bulundu.",
+    "aciklama": "Sesiniz, yaşınızdan çok daha fazlasını mı anlatıyor?\n\nArjantin, Şili, Kolombiya, Meksika ve Peru'dan 2.928 kişinin konuşma kayıtları incelendi; sağlıklı yetişkinlerin yanı sıra hafif bilişsel bozukluk, Alzheimer ve frontotemporal demans hastaları da çalışmaya dahil edildi. Araştırmacılar konuşma hızı, duraklamalar, ton, duygusal ifade, kelime hazinesi ve anlatım netliği gibi yüzlerce özelliği makine öğrenmesi modeline vererek her katılımcının 'konuşma yaşını' tahmin etti.\n\nGerçek yaş ile konuşmadan tahmin edilen yaş arasındaki farka 'konuşma yaş farkı' adı verildi ve bu fark beyin görüntüleme yöntemleriyle ölçülen beyin yaşı, üç farklı DNA metilasyon saati ile belirlenen epigenetik yaşlanma ve bilişsel test performansıyla ilişkili bulundu. Alzheimer hastalarında konuşma yaşındaki artış, hastalığın önemli bir kan belirteci olan p-tau217 düzeyinin yükselmesiyle de bağlantılıydı.\n\nAraştırmacılar, konuşmanın eğitim, gelir ve çocukluk deneyimleri gibi yaşam boyu sosyal etkenleri de yansıttığını belirtti; ancak çalışmanın tek bir zaman noktasında yapıldığını, konuşma yaşının gelecekteki demans riskini öngörüp öngöremeyeceğinin henüz netleşmediğini vurguladılar.\n\nKaynak: Hernandez, H., Pedraza, L. K., Santamaria-Garcia, H., Moguilner, S., Legaz, A., Prado, P., ... & Ibanez, A. (2026). Speech clocks decode dementia phenotypes, social exposome, and biological aging. Science Advances, 12(40). https://doi.org/10.1126/sciadv.aef9864\nGörseldeki bölge için kaynak: Gorno-Tempini ve ark. (2004). Cognition and anatomy in three variants of primary progressive aphasia. Annals of neurology. https://doi.org/10.1002/ana.10825\n\n#nörobilim #beyin #psikoloji #demans #yaşlanma",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "doi": "10.1126/sciadv.aef9864"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-19/hikaye_1.jpg",
+     "tasarim": "sanal-noron"
+    },
+    {
+     "gorsel": "2026-12-19/hikaye_2.jpg",
+     "tasarim": "bolum-testi"
+    },
+    {
+     "gorsel": "2026-12-19/hikaye_soru.jpg",
+     "tasarim": "soru-gazete",
+     "tur": "soru",
+     "soru_turu": "dogru_yanlis",
+     "soru": {
+      "etiket": "DOĞRU MU, YANLIŞ MI?",
+      "metin": "Dilin ucu tatlıyı, yanları ekşiyi algılar; dilde tat bölgelerinin haritası vardır.",
+      "soru": "Doğru mu, yanlış mı?",
+      "siklar": [
+       "Doğru",
+       "Yanlış"
+      ],
+      "dogru": 1,
+      "aciklama": "Yanlış. Bu “dil haritası” 1901 tarihli bir çalışmanın yanlış yorumlanmasından doğdu; temel tatların alıcıları dilin her yerinde bulunur.",
+      "kaynak": "Chandrashekar ve ark. (2006, Nature)"
+     },
+     "metin": "Doğru mu, yanlış mı?\n\nDilin ucu tatlıyı, yanları ekşiyi algılar; dilde tat bölgelerinin haritası vardır.\n\nÇıkartma sorusu: Doğru mu, yanlış mı?\n\nŞıklar:\nA) Doğru\nB) Yanlış\n\nDoğru cevap: B) Yanlış\n\nAçıklama: Yanlış. Bu “dil haritası” 1901 tarihli bir çalışmanın yanlış yorumlanmasından doğdu; temel tatların alıcıları dilin her yerinde bulunur.\nKaynak: Chandrashekar ve ark. (2006, Nature)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-18",
    "post": {
