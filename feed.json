@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-19T06:58:51+03:00",
+ "guncelleme": "2026-12-20T06:58:42+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-20",
+   "post": {
+    "gorsel": "2026-12-20/post.jpg",
+    "baslik": "Gün boyu düzenli ışık, derin uykuyu güçlendiriyor.",
+    "ust_ozet": "89 yetişkinin katıldığı ve 500 günden fazla veri toplanan bir çalışmada, gün içinde daha parlak ve düzenli ışığa maruz kalan kişilerin gecenin ilk yarısında daha güçlü derin uyku geçirdiği tespit edildi.",
+    "aciklama": "Uyku kalitesinin sırrı, yatmadan çok önce, gün içindeki ışık alışkanlıklarında saklı olabilir mi?\n\nManchester Üniversitesi ve İzmir Yüksek Teknoloji Enstitüsü'nden araştırmacılar, laboratuvar dışında gerçek yaşam koşullarında ışık ve uyku ilişkisini incelemek için 89 yetişkini izledi. Katılımcılar, vücudun iç saatini en çok etkileyen ışık türünü ölçen giyilebilir sensörler ile ticari uyku takip cihazları taktı ve günlük uyku günlükleri tuttu; toplamda 500 günü aşan veri toplandı.\n\nSonuçlar, gün içinde daha parlak ve zaman içinde tutarlı ışığa maruz kalan kişilerin, gecenin ilk bölümünde yoğunlaşan daha güçlü bir derin uyku yaşadığını ortaya koydu. Ayrıca uykusu daha bozuk olan, yani derin uyku veya REM uykusu azalan katılımcılarda, kişilerin kendi uyku algısı ile cihazların ölçtüğü gerçek veriler arasındaki fark daha da belirginleşti.\n\nAraştırmacılar, modern iç mekanlarda gündüzleri sönük, akşamları ise alışılmadık derecede parlak ışığa maruz kalmanın yaygın bir örüntü olduğunu ve bunun önceki çalışmalarda kronik sağlık sorunlarıyla ilişkilendirildiğini vurguladı. Araştırmanın baş yazarı Altug Didikoglu, daha parlak günler ve istikrarlı ışık rutinlerinin sadece hoş bir seçenek değil, sağlıklı uyku için temel bir unsur olabileceğini belirtti.\n\nKaynak: Akgun, S. G., Gemici, B., Roddis, C., Bickerstaff, L., Bano Otalora, B., Milosavljevic, N., Brown, T. M., Lucas, R. J., & Didikoglu, A. (2026). Light exposure and sleep architecture in real-world settings. npj Biological Timing and Sleep, 3(1). https://doi.org/10.1038/s44323-026-00087-z\n\n#nörobilim #beyin #psikoloji #uyku #sağlık",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+    "doi": "10.1038/s44323-026-00087-z"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-20/hikaye_1.jpg",
+     "tasarim": "dergi"
+    },
+    {
+     "gorsel": "2026-12-20/hikaye_2.jpg",
+     "tasarim": "ilk-bolum"
+    },
+    {
+     "gorsel": "2026-12-20/hikaye_soru.jpg",
+     "tasarim": "soru-minimal",
+     "tur": "soru",
+     "soru_turu": "bolge",
+     "soru": {
+      "etiket": "BEYİN HARİTASI",
+      "metin": "",
+      "soru": "Sağlakların büyük çoğunluğunda dil hangi beyin yarısında işlenir?",
+      "siklar": [
+       "Sol yarıda",
+       "Sağ yarıda",
+       "İki yarıda eşit",
+       "Beyincikte"
+      ],
+      "dogru": 0,
+      "aciklama": "Sol yarıda: Belirgin sağlakların yaklaşık %96'sında dil ağırlıkla soldadır; belirgin solaklarda bu oran yaklaşık dörtte üç.",
+      "kaynak": "Knecht ve ark. (2000, Brain)"
+     },
+     "metin": "Beyin haritası\n\nÇıkartma sorusu: Sağlakların büyük çoğunluğunda dil hangi beyin yarısında işlenir?\n\nŞıklar:\nA) Sol yarıda\nB) Sağ yarıda\nC) İki yarıda eşit\nD) Beyincikte\n\nDoğru cevap: A) Sol yarıda\n\nAçıklama: Sol yarıda: Belirgin sağlakların yaklaşık %96'sında dil ağırlıkla soldadır; belirgin solaklarda bu oran yaklaşık dörtte üç.\nKaynak: Knecht ve ark. (2000, Brain)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-19",
    "post": {
