@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-20T06:58:42+03:00",
+ "guncelleme": "2026-12-21T06:58:27+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-21",
+   "post": {
+    "gorsel": "2026-12-21/post.jpg",
+    "baslik": "Kreatin, egzersiz yapmadan bile kas gücünü artırabiliyor.",
+    "ust_ozet": "45-65 yaş arası 64 yetişkinle yapılan 12 haftalık çalışmada, günde 10 gram kreatin alanlar egzersiz yapmasa bile yaklaşık 1 kilo (2.4 pound) yağsız doku kazandı; egzersiz ve diyetle birleştirildiğinde ise hem kas kazancı hem yağ kaybı belirgin şekilde arttı.",
+    "aciklama": "Spor yapmadan kas kazanmak mümkün mü?\n\nTexas A&M Üniversitesi'nden Dr. Richard Kreider liderliğindeki ekip, 45-65 yaş arası 64 sağlıklı yetişkini 12 hafta boyunca izledi; katılımcılar gönüllü olarak egzersiz-diyet programına katılmayı ya da katılmamayı seçti, ardından günde 10 gram kreatin monohidrat ya da plasebo almak üzere rastgele gruplara ayrıldı.\n\nEgzersiz yapmayan ama kreatin alan katılımcılar yaklaşık 2.4 pound (1 kg'dan biraz az) yağsız doku kazandı ve bacak press ile bench press güçlerinde artış gösterdi; egzersiz programına dahil olup kreatin alanlarda ise güç artışı daha belirgindi.\n\nDiyetle kalori kısıtlaması yapan grupta kreatin alanlar neredeyse üç pound yağsız doku kazanırken yağ kütlelerini de azalttı; plasebo alan grupta ise yağsız dokuda neredeyse hiç değişim görülmedi. Araştırmacılara göre bu, kreatinin diyet ve egzersizle birlikte vücut yağ oranını daha etkili düşürdüğünü gösteren ilk çalışma.\n\nKaynak: Chun, J., Liu, Y., Kibler, G. L., Lee, H., Babakhani, K., Rhoades, N., Bivins, I., Ko, J., Dickerson, B., Gonzalez, D. E., Sowinski, R. J., Rasmussen, C. J., & Kreider, R. B. (2026). Effects of creatine supplementation with and without exercise and diet intervention on body composition, cognitive function, and markers of health in middle-aged and older adults. Journal of the International Society of Sports Nutrition, 23(sup1). https://doi.org/10.1080/15502783.2026.2716273\n\n#nörobilim #beyin #psikoloji #kreatin #saglikliyaslanma",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+    "doi": "10.1080/15502783.2026.2716273"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-21/hikaye_1.jpg",
+     "tasarim": "ders-notu"
+    },
+    {
+     "gorsel": "2026-12-21/hikaye_2.jpg",
+     "tasarim": "sanal-noron"
+    },
+    {
+     "gorsel": "2026-12-21/hikaye_soru.jpg",
+     "tasarim": "soru-lab",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Bir sabah aynaya bakan Cem, yüzünün sağ yarısının sarktığını, o gözünü kapatamadığını ve alnını kırıştıramadığını görüyor. Kolu, bacağı ve konuşması normal.",
+      "soru": "En olası tablo hangisi?",
+      "siklar": [
+       "İnme (beyne giden damar tıkanması)",
+       "Diş apsesi",
+       "Migren atağı",
+       "Yüz sinirinin felci (Bell felci)"
+      ],
+      "dogru": 3,
+      "aciklama": "Bell felci: Yüz kaslarını yöneten sinir etkilenir, alın da tutulur; inmede ise alın çoğu zaman korunur. Yine de ani yüz felcinde hemen doktora gidilmeli.",
+      "kaynak": "Bell (1821); Peitersen (2002, Acta Oto-Laryngologica)"
+     },
+     "metin": "Vaka sorusu\n\nBir sabah aynaya bakan Cem, yüzünün sağ yarısının sarktığını, o gözünü kapatamadığını ve alnını kırıştıramadığını görüyor. Kolu, bacağı ve konuşması normal.\n\nÇıkartma sorusu: En olası tablo hangisi?\n\nŞıklar:\nA) İnme (beyne giden damar tıkanması)\nB) Diş apsesi\nC) Migren atağı\nD) Yüz sinirinin felci (Bell felci)\n\nDoğru cevap: D) Yüz sinirinin felci (Bell felci)\n\nAçıklama: Bell felci: Yüz kaslarını yöneten sinir etkilenir, alın da tutulur; inmede ise alın çoğu zaman korunur. Yine de ani yüz felcinde hemen doktora gidilmeli.\nKaynak: Bell (1821); Peitersen (2002, Acta Oto-Laryngologica)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-20",
    "post": {
