@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-21T06:58:27+03:00",
+ "guncelleme": "2026-12-22T06:58:28+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-22",
+   "post": {
+    "gorsel": "2026-12-22/post.jpg",
+    "baslik": "Üç yaygın uyku alışkanlığı beyni yaşlandırıyor olabilir.",
+    "ust_ozet": "23.000'den fazla orta yaş ve yaşlı yetişkinin verileri incelendiğinde, 7-9 saat dışında uyumanın, gündüz şekerlemesi yapmanın ve uykuya dalmakta güçlük çekmenin beyindeki beyaz cevher lezyon hacmiyle ilişkili olduğu bulundu. Katılımcılar önce uyku anketi doldurdu, yaklaşık 9 yıl sonra MRI ile beyinleri tarandı.",
+    "aciklama": "Uyku süresi, şekerleme ve uykusuzluk beyni gerçekten yaşlandırıyor mu?\n\nArizona Üniversitesi ve Southern California Üniversitesi araştırmacıları, büyük bir biyomedikal veritabanından 23.000'den fazla orta yaş ve yaşlı yetişkinin verilerini inceledi. Katılımcılar 2006-2010 yılları arasında uyku süresi, gündüz şekerlemesi, uykuya dalma güçlüğü, istemsiz uyuklama ve horlama hakkında anket doldurdu, yaklaşık dokuz yıl sonra ise beyin MR taramasından geçirildi.\n\nBaşlangıçta beş uyku davranışının da beyaz cevher lezyon hacmiyle ilişkili göründüğü, ancak yüksek tansiyon, sigara ve hareketsizlik gibi etkenler hesaba katıldığında yalnızca üç ilişkinin kaldığı belirlendi: önerilen aralık dışında uyku süresi, sık gündüz şekerlemesi ve uykuya dalma güçlüğü. Haftada yedi saatten az uyuyanlarda lezyon hacminin daha yüksek olduğu gözlendi.\n\nAraştırmacılar bu bulguların doğrudan neden-sonuç ilişkisi kurmadığını, ancak bu üç uyku alışkanlığının değiştirilebilir olmasının umut verici olduğunu vurguladı.\n\nKaynak: Ally, M., Aslan, D. H., Sayre, M. K., Bharadwaj, P. K., Maltagliati, S., Grilli, M. D., Lai, M. H. C., Wilcox, R. R., Klimentidis, Y. C., Raichlen, D. A., & Alexander, G. E. (2026). Associations of sleep behaviors with white matter hyperintensity volume in middle-aged to older adults. Alzheimer's & Dementia, 22(5). https://doi.org/10.1002/alz.71457\nGörseldeki bölge için kaynak: Fjell ve ark. (2020). Self-reported sleep relates to hippocampal atrophy across the adult lifespan: results from the Lifebrain consortium. Sleep. https://doi.org/10.1093/sleep/zsz280\n\n#nörobilim #beyin #psikoloji #uyku #alzheimer",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+    "doi": "10.1002/alz.71457"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-22/hikaye_1.jpg",
+     "tasarim": "ilk-bolum"
+    },
+    {
+     "gorsel": "2026-12-22/hikaye_2.jpg",
+     "tasarim": "minimal"
+    },
+    {
+     "gorsel": "2026-12-22/hikaye_soru.jpg",
+     "tasarim": "soru-murdum",
+     "tur": "soru",
+     "soru_turu": "bilgi",
+     "soru": {
+      "etiket": "BEYİN BİLGİSİ",
+      "metin": "",
+      "soru": "Beynin planlama ve kendini frenlemeyle ilgili ön kısmı ne zaman olgunlaşır?",
+      "siklar": [
+       "20'li yaşlarda",
+       "7 yaş civarında",
+       "12 yaş civarında",
+       "Doğumda hazırdır"
+      ],
+      "dogru": 0,
+      "aciklama": "Beyin arkadan öne doğru olgunlaşır; alın lobunun ön kısmı en son, yirmili yaşların başına doğru olgunlaşmasını tamamlar.",
+      "kaynak": "Gogtay ve ark. (2004, PNAS)"
+     },
+     "metin": "Beyin bilgisi\n\nÇıkartma sorusu: Beynin planlama ve kendini frenlemeyle ilgili ön kısmı ne zaman olgunlaşır?\n\nŞıklar:\nA) 20'li yaşlarda\nB) 7 yaş civarında\nC) 12 yaş civarında\nD) Doğumda hazırdır\n\nDoğru cevap: A) 20'li yaşlarda\n\nAçıklama: Beyin arkadan öne doğru olgunlaşır; alın lobunun ön kısmı en son, yirmili yaşların başına doğru olgunlaşmasını tamamlar.\nKaynak: Gogtay ve ark. (2004, PNAS)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-21",
    "post": {
