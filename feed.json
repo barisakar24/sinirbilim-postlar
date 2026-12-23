@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-22T06:58:28+03:00",
+ "guncelleme": "2026-12-23T06:58:19+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-23",
+   "post": {
+    "gorsel": "2026-12-23/post.jpg",
+    "baslik": "Deniz hayvanından elde edilen madde hafızayı gençleştirebilir.",
+    "ust_ozet": "Deniz kestanesi benzeri 'sea squirt' adlı deniz hayvanından elde edilen plazmalojen takviyesi, yaşlı dişi farelere iki ay boyunca verildi; takviye alan farelerde sinaps sayısı arttı, beyin iltihabı azaldı ve hafıza testlerinde performans gençlere yaklaştı. Ayrıca 2026'da yapılan insan denemesinde, 40 yaş üstü 68 kişiye 12 hafta tarak kökenli plazmalojen verildi; 66 kişilik analizde sözel hafıza belirgin şekilde yükseldi.",
+    "aciklama": "Yaşlanmayla kaybolan hafızayı geri getirebilecek madde, okyanusun dibinde mi saklı?\n\nStanford, Şanghay Jiao Tong ve Çin Bilimler Akademisi'nden araştırmacılar, deniz kestanesine benzeyen 'sea squirt' adlı deniz canlısından elde edilen plazmalojen adlı yağ molekülünü yaşlı dişi farelere iki ay boyunca verdi. Takviye alan farelerde sinaps sayısı ve yapısı iyileşti, hipokampüste yeni nöron oluşumuyla ilişkili etkinlik arttı, beyindeki bağışıklık hücrelerinin (mikroglia) aşırı aktivasyonu ve iltihap ise azaldı.\n\nFarelerin hafızası, beş gün boyunca gizli bir platformu bulmaya çalıştıkları Morris su labirenti testiyle ölçüldü; takviye alan yaşlı fareler, platformu genç farelere yakın hızda bulmayı öğrendi. İlginç biçimde, takviye başladıktan yaklaşık üç hafta sonra farelerin tüylerinde yeni, parlak siyah kıllar çıkmaya başladı.\n\n2026'da yayımlanan ayrı bir insan denemesinde, 40 yaş üstü 68 sağlıklı Japon yetişkine 12 hafta boyunca tarak kökenli plazmalojen ya da plasebo verildi; katılımcılar ve araştırmacılar hangi grupta olduklarını bilmiyordu. Analize alınan 66 kişiden plazmalojen alanların sözel hafıza testlerindeki puanları plasebo grubuna göre belirgin şekilde yüksek çıktı, ancak araştırma şirket destekli ve kısa süreliydi; daha büyük ve bağımsız çalışmalara ihtiyaç var.\n\nKaynak: Gu, J., Chen, L., Sun, R., Wang, J.-L., Wang, J., Lin, Y., Lei, S., Zhang, Y., Lv, D., Jiang, F., Deng, Y., Collman, J. P., & Fu, L. (2022). Plasmalogens eliminate aging-associated synaptic defects and microglia-mediated neuroinflammation in mice. Frontiers in Molecular Biosciences, 9. https://doi.org/10.3389/fmolb.2022.815320\n\n#nörobilim #beyin #psikoloji #hafıza #yaşlanma",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "doi": "10.3389/fmolb.2022.815320"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-23/hikaye_1.jpg",
+     "tasarim": "bolum-testi"
+    },
+    {
+     "gorsel": "2026-12-23/hikaye_2.jpg",
+     "tasarim": "beyin-avi"
+    },
+    {
+     "gorsel": "2026-12-23/hikaye_soru.jpg",
+     "tasarim": "soru-gazete",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Bir araba kazasından sonra 65 yaşındaki bir ressam dünyayı siyah, beyaz ve gri görmeye başlıyor; domatesler ona simsiyah görünüyor. Gözleri sağlam.",
+      "soru": "Bu durumun adı ne?",
+      "siklar": [
+       "Doğuştan gelen renk körlüğü",
+       "Katarakt",
+       "Beyne bağlı renk körlüğü",
+       "Gece körlüğü"
+      ],
+      "dogru": 2,
+      "aciklama": "Beyne bağlı (serebral) akromatopsi: Gözler renkleri alır ama beyindeki renk işleyen bölge hasar gördüğü için renk algısı kaybolur. Oliver Sacks bu ressamın hikâyesini anlattı.",
+      "kaynak": "Sacks ve Wasserman (1987, The New York Review of Books)"
+     },
+     "metin": "Vaka sorusu\n\nBir araba kazasından sonra 65 yaşındaki bir ressam dünyayı siyah, beyaz ve gri görmeye başlıyor; domatesler ona simsiyah görünüyor. Gözleri sağlam.\n\nÇıkartma sorusu: Bu durumun adı ne?\n\nŞıklar:\nA) Doğuştan gelen renk körlüğü\nB) Katarakt\nC) Beyne bağlı renk körlüğü\nD) Gece körlüğü\n\nDoğru cevap: C) Beyne bağlı renk körlüğü\n\nAçıklama: Beyne bağlı (serebral) akromatopsi: Gözler renkleri alır ama beyindeki renk işleyen bölge hasar gördüğü için renk algısı kaybolur. Oliver Sacks bu ressamın hikâyesini anlattı.\nKaynak: Sacks ve Wasserman (1987, The New York Review of Books)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-22",
    "post": {
