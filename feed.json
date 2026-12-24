@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-23T06:58:19+03:00",
+ "guncelleme": "2026-12-24T06:58:19+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-24",
+   "post": {
+    "gorsel": "2026-12-24/post.jpg",
+    "baslik": "Hayatın ilk 1000 gününde az şeker, ruh sağlığını koruyabilir.",
+    "ust_ozet": "66.223 kişilik İngiltere Biobank verisi incelendiğinde, hamilelikten 2 yaşına kadar şeker kısıtlamasına maruz kalanlarda anksiyete riski %24, depresyon riski %21 daha düşük bulundu.",
+    "aciklama": "1953'te İngiltere'de şeker karnesi uygulaması aniden kaldırılınca şeker tüketimi hızla arttı, bu da bilim insanlarına doğal bir deney imkânı sundu.\n\nAraştırmacılar, 66.223 UK Biobank katılımcısının doğum tarihlerini bu politika değişikliğiyle karşılaştırarak, kimin ne kadar süre şeker kısıtlamasına maruz kaldığını tahmin etti; bireysel beslenme kayıtlarına değil, doğum zamanlamasına dayandılar.\n\nSonuçlara göre, şeker karnesi döneminde doğanlarda anksiyete riski %17, depresyon riski %14 daha düşüktü; hamilelikten 2 yaşına kadar kısıtlamaya maruz kalanlarda bu oranlar sırasıyla %24 ve %21'e çıktı. Ayrıca bu grupta anksiyete tanısı ortalama 2 yıl, depresyon tanısı ise 4 yıl daha geç konuldu.\n\nAraştırmacılar bunun doğrudan nedensellik kanıtı olmadığını, gerçek şeker tüketiminin ölçülmediğini ve anne beslenmesine dair başka etkenlerin de rol oynayabileceğini vurguluyor; konunun netleşmesi için bireysel beslenme verileriyle yapılacak yeni çalışmalara ihtiyaç olduğunu belirtiyorlar.\n\nKaynak: Dou, X., Su, Y., Huang, Y., He, M., Zhang, B., Li, X., Lin, H., & Yang, Y. (2026). Sugar restriction during the first 1000 days after conception and its association with decreased risk of anxiety and depression. General Psychiatry, 39(4). https://doi.org/10.1002/gps3.70038\n\n#nörobilim #beyin #psikoloji #beslenme #ruhsağlığı",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+    "doi": "10.1002/gps3.70038"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-24/hikaye_1.jpg",
+     "tasarim": "akis"
+    },
+    {
+     "gorsel": "2026-12-24/hikaye_2.jpg",
+     "tasarim": "dergi"
+    },
+    {
+     "gorsel": "2026-12-24/hikaye_soru.jpg",
+     "tasarim": "soru-minimal",
+     "tur": "soru",
+     "soru_turu": "arastirma",
+     "soru": {
+      "etiket": "ARAŞTIRMA SORUSU",
+      "metin": "4 yaşındaki çocuklara bir ikram sunuldu: Hemen yerlerse bir, bekleyebilirlerse iki tane alacaklardı. 900'ü aşkın çocuk 15 yaşına kadar izlendi.",
+      "soru": "Beklemekle okul başarısı arasındaki bağ nasıl çıktı?",
+      "siklar": [
+       "Eskisinden çok daha güçlü",
+       "Ters yönde",
+       "Eskisiyle aynı",
+       "Eskisinden çok daha zayıf"
+      ],
+      "dogru": 3,
+      "aciklama": "İlişki ilk çalışmalardakinin yaklaşık yarısıydı; aile ve ev ortamı hesaba katılınca üçte iki küçüldü.",
+      "kaynak": "Watts, Duncan ve Quan (2018, Psychological Science)"
+     },
+     "metin": "Araştırma sorusu\n\n4 yaşındaki çocuklara bir ikram sunuldu: Hemen yerlerse bir, bekleyebilirlerse iki tane alacaklardı. 900'ü aşkın çocuk 15 yaşına kadar izlendi.\n\nÇıkartma sorusu: Beklemekle okul başarısı arasındaki bağ nasıl çıktı?\n\nŞıklar:\nA) Eskisinden çok daha güçlü\nB) Ters yönde\nC) Eskisiyle aynı\nD) Eskisinden çok daha zayıf\n\nDoğru cevap: D) Eskisinden çok daha zayıf\n\nAçıklama: İlişki ilk çalışmalardakinin yaklaşık yarısıydı; aile ve ev ortamı hesaba katılınca üçte iki küçüldü.\nKaynak: Watts, Duncan ve Quan (2018, Psychological Science)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-23",
    "post": {
