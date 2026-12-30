@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-24T06:58:19+03:00",
+ "guncelleme": "2026-12-30T21:25:00+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-30",
+   "post": {
+    "gorsel": "2026-12-30/post.jpg",
+    "baslik": "Bağırsak bakterileri farelerde hafıza kaybını tetikliyor.",
+    "ust_ozet": "Stanford ve Arc Institute araştırmacıları farelerde bağırsak bakterileri ile hafıza kaybı arasındaki bağlantıyı inceledi. Yaşlı farelerin bağırsak mikropları genç farelere aktarılınca hafıza testlerinde belirgin düşüş görüldü. Vagus siniri uyarıldığında yaşlı farelerin hafızası genç farelerle aynı seviyeye çıktı.",
+    "aciklama": "Yaşlanan bağırsak neden hafızayı etkiliyor?\n\nStanford Üniversitesi ve Arc Institute araştırmacıları farelerle bir deney yaptı. Genç farelerle (2 aylık) yaşlı fareleri (18 aylık) aynı kafeste bir ay bir arada tuttular. Genç farelerin bağırsak bakterileri bu sürede yaşlı farelerinkine benzedi ve bu farelerin hafıza testlerindeki performansı düştü.\n\nAraştırmacılar steril koşullarda büyütülen, hiç bağırsak bakterisi olmayan fareleri de inceledi. Bu farelere yaşlı fare mikrobu nakledildiğinde genç farelerin hafızası bozuldu ama bağırsak bakterisi hiç olmayan yaşlı fareler yaşlandıkça hafıza kaybı yaşamadı. Araştırmacılar ayrıca Parabacteroides goldsteinii adlı bir bakterinin yaşla birlikte arttığını ve hafıza düşüşüyle ilişkili olduğunu buldu.\n\nBu bakteri bağışıklık hücrelerini tetikleyip iltihap oluşturuyor. İltihap, bağırsaktan beyne sinyal taşıyan vagus sinirini bozuyor ve hipokampüs adlı hafıza bölgesinin aktivitesini düşürüyor. Yaşlı farelerin vagus siniri ilaçla uyarıldığında hafıza testlerindeki performansları genç farelerle aynı düzeye çıktı.\n\nKaynak: Cox, T. O., Devason, A. S., de Araujo, A., Mason, S., Subramanian, M., Salvador, A. F. M., Descamps, H. C., Kim, J., Zhu, Y., Litichevskiy, L., Jung, S., Song, W.-S., Cortés-Martín, A., Henderson, N. T., Huang, K.-P., Nguyen, T., Sae-Lee, W., Umana, I. C., Sacta, M., ... Thaiss, C. A. (2026). Intestinal interoceptive dysfunction drives age-associated cognitive decline. Nature, 652(8109), 442. https://doi.org/10.1038/s41586-026-10191-6\n\n#nörobilim #beyin #psikoloji #mikrobiyom #hafıza",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "doi": "10.1038/s41586-026-10191-6"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-30/hikaye_1.jpg",
+     "tasarim": "krem-liste"
+    },
+    {
+     "gorsel": "2026-12-30/hikaye_2.jpg",
+     "tasarim": "sanal-noron"
+    },
+    {
+     "gorsel": "2026-12-30/hikaye_soru.jpg",
+     "tasarim": "soru-mercan",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "İngiliz müzisyen Clive Wearing bir beyin iltihabından sonra olayları ancak birkaç saniye aklında tutabiliyor; günlüğüne sürekli “Şimdi ilk kez uyandım” yazıyor. Ama piyanoyu kusursuz çalıyor.",
+      "soru": "Piyano çalmayı neden unutmadı?",
+      "siklar": [
+       "Müzik yalnız sağ beyinde saklanır",
+       "Beceriler ayrı yerde saklanır",
+       "Notaları her gün yeniden öğrenir",
+       "Hastalık yalnız gözlerini etkiledi"
+      ],
+      "dogru": 1,
+      "aciklama": "Olayların anısı ile beceri anısı (bisiklet sürmek, piyano çalmak) beyinde farklı sistemlere dayanır. Wearing'in hipokampusu ağır hasar gördü; beceri hafızası ise büyük ölçüde korundu.",
+      "kaynak": "Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
+     },
+     "metin": "Vaka sorusu\n\nİngiliz müzisyen Clive Wearing bir beyin iltihabından sonra olayları ancak birkaç saniye aklında tutabiliyor; günlüğüne sürekli “Şimdi ilk kez uyandım” yazıyor. Ama piyanoyu kusursuz çalıyor.\n\nÇıkartma sorusu: Piyano çalmayı neden unutmadı?\n\nŞıklar:\nA) Müzik yalnız sağ beyinde saklanır\nB) Beceriler ayrı yerde saklanır\nC) Notaları her gün yeniden öğrenir\nD) Hastalık yalnız gözlerini etkiledi\n\nDoğru cevap: B) Beceriler ayrı yerde saklanır\n\nAçıklama: Olayların anısı ile beceri anısı (bisiklet sürmek, piyano çalmak) beyinde farklı sistemlere dayanır. Wearing'in hipokampusu ağır hasar gördü; beceri hafızası ise büyük ölçüde korundu.\nKaynak: Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-24",
    "post": {
