@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T21:31:49+03:00",
+ "guncelleme": "2026-12-30T21:50:16+03:00",
  "gunler": [
   {
    "tarih": "2026-12-30",
@@ -40,6 +40,46 @@
       "kaynak": "Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
      },
      "metin": "Vaka sorusu\n\nİngiliz müzisyen Clive Wearing bir beyin iltihabından sonra olayları ancak birkaç saniye aklında tutabiliyor; günlüğüne sürekli “Şimdi ilk kez uyandım” yazıyor. Ama piyanoyu kusursuz çalıyor.\n\nÇıkartma sorusu: Piyano çalmayı neden unutmadı?\n\nŞıklar:\nA) Müzik yalnız sağ beyinde saklanır\nB) Beceriler ayrı yerde saklanır\nC) Notaları her gün yeniden öğrenir\nD) Hastalık yalnız gözlerini etkiledi\n\nDoğru cevap: B) Beceriler ayrı yerde saklanır\n\nAçıklama: Olayların anısı ile beceri anısı (bisiklet sürmek, piyano çalmak) beyinde farklı sistemlere dayanır. Wearing'in hipokampusu ağır hasar gördü; beceri hafızası ise büyük ölçüde korundu.\nKaynak: Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-26",
+   "post": {
+    "gorsel": "2026-12-26/post.jpg",
+    "baslik": "Yirmi dakikalık meditasyon hata fark etmeyi güçlendirir.",
+    "ust_ozet": "Michigan State Üniversitesi'nde 212 kadın öğrenci üzerinde yapılan deneyde, 20 dakikalık meditasyon yapan grupta hata fark etme ile ilgili beyin sinyali güçlendi. Katılımcılar EEG ile izlendi, ancak test performansında anında bir iyileşme görülmedi.",
+    "aciklama": "Meditasyon yapmayan biri, sadece 20 dakika içinde beyin aktivitesini değiştirebilir mi?\n\nMichigan State Üniversitesi'nden araştırmacılar, meditasyon deneyimi olmayan 212 kadın öğrenciyi iki gruba ayırdı. Bir grup 20 dakikalık açık izleme meditasyonu dinledi, diğer grup ise ikinci dil öğrenimi üzerine bir konuşma dinledi.\n\nAraştırmacılar katılımcıların beyin elektriksel aktivitesini EEG ile ölçtü. Katılımcılar daha sonra bir bilgisayar testinde ortadaki okun yönünü, etrafındaki dikkat dağıtıcı oklara rağmen hızlıca belirlemeye çalıştı.\n\nMeditasyon yapan grupta, hatanın bilinçli fark edilmesiyle ilişkili \"hata pozitifliği\" adlı sinyal güçlendi. Buna karşın katılımcıların test performansı ya da yaptıkları hata sayısı, kontrol grubuna göre anında değişmedi.\n\nKaynak: Lin, Y., Eckerle, W. D., Peng, L. W., & Moser, J. S. (2019). On variation in mindfulness training: A multimodal study of brief open monitoring meditation on error monitoring. Brain Sciences, 9(9), 226. https://doi.org/10.3390/brainsci9090226\n\n#nörobilim #beyin #psikoloji #meditasyon #dikkat",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+    "doi": "10.3390/brainsci9090226"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-26/hikaye_1.jpg",
+     "tasarim": "iki-renk"
+    },
+    {
+     "gorsel": "2026-12-26/hikaye_2.jpg",
+     "tasarim": "krem-liste"
+    },
+    {
+     "gorsel": "2026-12-26/hikaye_soru.jpg",
+     "tasarim": "soru-mercan",
+     "tur": "soru",
+     "soru_turu": "dogru_yanlis",
+     "soru": {
+      "etiket": "DOĞRU MU, YANLIŞ MI?",
+      "metin": "Beyin dokusunun kendisi ağrı hissetmez.",
+      "soru": "Doğru mu, yanlış mı?",
+      "siklar": [
+       "Doğru",
+       "Yanlış"
+      ],
+      "dogru": 0,
+      "aciklama": "Doğru. Beyin dokusunda ağrı alıcısı yoktur (zarları ve damarları ise ağrıya duyarlıdır). Bu sayede bazı beyin ameliyatları hasta uyanıkken yapılabiliyor.",
+      "kaynak": "Penfield ve Boldrey (1937, Brain)"
+     },
+     "metin": "Doğru mu, yanlış mı?\n\nBeyin dokusunun kendisi ağrı hissetmez.\n\nÇıkartma sorusu: Doğru mu, yanlış mı?\n\nŞıklar:\nA) Doğru\nB) Yanlış\n\nDoğru cevap: A) Doğru\n\nAçıklama: Doğru. Beyin dokusunda ağrı alıcısı yoktur (zarları ve damarları ise ağrıya duyarlıdır). Bu sayede bazı beyin ameliyatları hasta uyanıkken yapılabiliyor.\nKaynak: Penfield ve Boldrey (1937, Brain)"
     }
    ]
   },
