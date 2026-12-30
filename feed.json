@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T21:51:59+03:00",
+ "guncelleme": "2026-12-30T21:53:33+03:00",
  "gunler": [
   {
    "tarih": "2026-12-30",
@@ -40,6 +40,48 @@
       "kaynak": "Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
      },
      "metin": "Vaka sorusu\n\nİngiliz müzisyen Clive Wearing bir beyin iltihabından sonra olayları ancak birkaç saniye aklında tutabiliyor; günlüğüne sürekli “Şimdi ilk kez uyandım” yazıyor. Ama piyanoyu kusursuz çalıyor.\n\nÇıkartma sorusu: Piyano çalmayı neden unutmadı?\n\nŞıklar:\nA) Müzik yalnız sağ beyinde saklanır\nB) Beceriler ayrı yerde saklanır\nC) Notaları her gün yeniden öğrenir\nD) Hastalık yalnız gözlerini etkiledi\n\nDoğru cevap: B) Beceriler ayrı yerde saklanır\n\nAçıklama: Olayların anısı ile beceri anısı (bisiklet sürmek, piyano çalmak) beyinde farklı sistemlere dayanır. Wearing'in hipokampusu ağır hasar gördü; beceri hafızası ise büyük ölçüde korundu.\nKaynak: Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-28",
+   "post": {
+    "gorsel": "2026-12-28/post.jpg",
+    "baslik": "İki babun, kolay ödül yerine zor görevi seçti.",
+    "ust_ozet": "Fransa'da 22 babun üzerinde yapılan deneyde, maymunlar dokunmatik ekrandan kolay ya da zor görevler seçebildi. 1500 denemenin sonunda çoğu babun kolay ödülü tercih ederken, Mako ve Lome adlı iki babun ısrarla zor görevleri seçti.",
+    "aciklama": "Bir maymun, kolay ödül varken zor bir görevi neden seçer?\n\nFransa'daki CNRS Primatoloji İstasyonu'nda araştırmacılar 22 babun ile çalıştı. Maymunlar dokunmatik ekrandan görev seçti. Doğru sembolü bulunca yiyecek ödülü aldı. Görevler kolaydan zora değişti. Bazılarında yanlış sembol hiç yoktu, bazılarında üç tane vardı.\n\nHer babun 1500 deneme tamamladı. Araştırmacılar bu verileri matematiksel modellerle inceledi. Maymunlar deneye istedikleri zaman girip çıktı. Kimse onları zorlamadı.\n\nÇoğu babun en kolay görevi seçti. Bu tercih denemelerin yaklaşık üçte ikisinde görüldü. Ama Mako ve Lome adlı iki babun farklı davrandı. Kolay seçenek varken zor görevleri tercih ettiler.\n\nAraştırmacılar bu davranışı öğrenmenin kendisinden zevk almayla açıkladı. Ancak grubun küçük olduğunu ve maymunların uzun eğitimden geçtiğini belirttiler. İnsanla benzetme yapmanın henüz erken olduğunu vurguladılar.\n\nKaynak: Baudouin, N., Ten, A., Mercier, H., & Claidière, N. (2026). Do Guinea baboons learn for the sake of it? Evidence consistent with curiosity driven by learning progress in Papio papio. PLOS One, 21(12), e0362752. https://doi.org/10.1371/journal.pone.0362752\n\n#nörobilim #beyin #psikoloji #hayvandavranışı #merak",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+    "doi": "10.1371/journal.pone.0362752"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-28/hikaye_1.jpg",
+     "tasarim": "dergi"
+    },
+    {
+     "gorsel": "2026-12-28/hikaye_2.jpg",
+     "tasarim": "iki-renk"
+    },
+    {
+     "gorsel": "2026-12-28/hikaye_soru.jpg",
+     "tasarim": "soru-minimal",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "62 yaşındaki Mehmet Bey ağır bir işten sonra saatlerce aynı soruları soruyor; yeni hiçbir şey aklında kalmıyor. Kim olduğunu biliyor; ertesi gün tamamen iyi.",
+      "soru": "Bu tablonun adı ne?",
+      "siklar": [
+       "Alzheimer hastalığı",
+       "Travmaya bağlı unutkanlık",
+       "Korsakoff sendromu",
+       "Geçici unutkanlık atağı"
+      ],
+      "dogru": 3,
+      "aciklama": "Geçici global amnezi: Yeni anı kaydı birkaç saat durur ve 24 saat içinde düzelir. MR'da hafıza merkezi hipokampusta geçici, küçük izler görülebilir.",
+      "kaynak": "Bartsch ve ark. (2006, Brain)"
+     },
+     "metin": "Vaka sorusu\n\n62 yaşındaki Mehmet Bey ağır bir işten sonra saatlerce aynı soruları soruyor; yeni hiçbir şey aklında kalmıyor. Kim olduğunu biliyor; ertesi gün tamamen iyi.\n\nÇıkartma sorusu: Bu tablonun adı ne?\n\nŞıklar:\nA) Alzheimer hastalığı\nB) Travmaya bağlı unutkanlık\nC) Korsakoff sendromu\nD) Geçici unutkanlık atağı\n\nDoğru cevap: D) Geçici unutkanlık atağı\n\nAçıklama: Geçici global amnezi: Yeni anı kaydı birkaç saat durur ve 24 saat içinde düzelir. MR'da hafıza merkezi hipokampusta geçici, küçük izler görülebilir.\nKaynak: Bartsch ve ark. (2006, Brain)"
     }
    ]
   },
