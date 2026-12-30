@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T21:25:00+03:00",
+ "guncelleme": "2026-12-30T21:31:49+03:00",
  "gunler": [
   {
    "tarih": "2026-12-30",
@@ -40,6 +40,48 @@
       "kaynak": "Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
      },
      "metin": "Vaka sorusu\n\nİngiliz müzisyen Clive Wearing bir beyin iltihabından sonra olayları ancak birkaç saniye aklında tutabiliyor; günlüğüne sürekli “Şimdi ilk kez uyandım” yazıyor. Ama piyanoyu kusursuz çalıyor.\n\nÇıkartma sorusu: Piyano çalmayı neden unutmadı?\n\nŞıklar:\nA) Müzik yalnız sağ beyinde saklanır\nB) Beceriler ayrı yerde saklanır\nC) Notaları her gün yeniden öğrenir\nD) Hastalık yalnız gözlerini etkiledi\n\nDoğru cevap: B) Beceriler ayrı yerde saklanır\n\nAçıklama: Olayların anısı ile beceri anısı (bisiklet sürmek, piyano çalmak) beyinde farklı sistemlere dayanır. Wearing'in hipokampusu ağır hasar gördü; beceri hafızası ise büyük ölçüde korundu.\nKaynak: Wilson, Baddeley ve Kapur (1995, Journal of Clinical and Experimental Neuropsychology)"
+    }
+   ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "post": {
+    "gorsel": "2026-12-25/post.jpg",
+    "baslik": "Basit bir kan testi Alzheimer teşhis hatalarını düzeltiyor.",
+    "ust_ozet": "WashU Medicine liderliğinde yapılan ve 3.300'den fazla kişiyi kapsayan çalışmada, PrecivityAD2 adlı kan testi Alzheimer teşhisindeki hataların yaklaşık dörtte üçünü düzeltti. Doktorlar yalnız klinik değerlendirmeyle çalıştığında vakaların yüzde 26'sında yanlış karar verdi, kan testi eklendiğinde doğruluk oranı yüzde 93'e çıktı.",
+    "aciklama": "Bir kan testi, Alzheimer teşhisindeki yanlışların çoğunu yakalayabilir mi?\n\nWashU Medicine liderliğindeki araştırmacılar, C2N Diagnostics şirketinin geliştirdiği PrecivityAD2 adlı kan testini test etti. Çalışmaya ABD, İsveç, Tayvan ve Güney Kore'den 3.300'den fazla kişi katıldı. Katılımcılar birinci basamak kliniklerde, hafıza merkezlerinde ve araştırma merkezlerinde değerlendirildi.\n\nAraştırmacılar önce 1.194 kişilik bir grupta doktorların yalnız klinik muayeneyle verdiği kararları inceledi. Doktorlar bu şekilde vakaların yüzde 26'sında Alzheimer olup olmadığını yanlış değerlendirdi. Kan testi sonucu da pozitif çıktığında doğruluk oranı yüzde 65'ten yüzde 93'e yükseldi.\n\nAna çalışma grubunda katılımcıların yüzde 81'i net bir pozitif ya da negatif sonuç aldı. Pozitif sonuçlar amiloid varlığını yüzde 94 oranında, negatif sonuçlar amiloid yokluğunu yüzde 92 oranında doğru gösterdi. Araştırmacılar, testin diyabet ve böbrek hastalığı gibi durumlardan diğer testler kadar etkilenmediğini de belirtti.\n\nKaynak: Schindler, S. E., Rabinovici, G. D., Stomrud, E., Morris, J. C., Xiong, C., Petersen, K. K., ... Palmqvist, S. (2026). Clinical validation of a novel blood test to detect brain amyloid pathology. JAMA Neurology. https://doi.org/10.1001/jamaneurol.2026.4884\n\n#nörobilim #beyin #psikoloji #alzheimer #sağlık",
+    "kaynak_url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+    "doi": "10.1001/jamaneurol.2026.4884"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-25/hikaye_1.jpg",
+     "tasarim": "dort-kart"
+    },
+    {
+     "gorsel": "2026-12-25/hikaye_2.jpg",
+     "tasarim": "gece-lab"
+    },
+    {
+     "gorsel": "2026-12-25/hikaye_soru.jpg",
+     "tasarim": "soru-orman",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Beyninin sağ yarısında inme geçiren Nuran Hanım'ın sol kolu tutmuyor. O ise kabul etmiyor: “Kolum iyi, sadece yorgunum.” Zihni açık.",
+      "soru": "Bu tablonun adı ne?",
+      "siklar": [
+       "Felci fark etmeme (anozognozi)",
+       "Yabancı el sendromu",
+       "Hayalet uzuv",
+       "Hastalık hastalığı (hipokondri)"
+      ],
+      "dogru": 0,
+      "aciklama": "Anozognozi: Kişi felcini inkâr etmiyor, gerçekten fark edemiyor. Sağ beyin inmesinde ilk günlerde %32, altı ayda %5 oranında görülür.",
+      "kaynak": "Babinski (1914); Vocat ve ark. (2010, Brain)"
+     },
+     "metin": "Vaka sorusu\n\nBeyninin sağ yarısında inme geçiren Nuran Hanım'ın sol kolu tutmuyor. O ise kabul etmiyor: “Kolum iyi, sadece yorgunum.” Zihni açık.\n\nÇıkartma sorusu: Bu tablonun adı ne?\n\nŞıklar:\nA) Felci fark etmeme (anozognozi)\nB) Yabancı el sendromu\nC) Hayalet uzuv\nD) Hastalık hastalığı (hipokondri)\n\nDoğru cevap: A) Felci fark etmeme (anozognozi)\n\nAçıklama: Anozognozi: Kişi felcini inkâr etmiyor, gerçekten fark edemiyor. Sağ beyin inmesinde ilk günlerde %32, altı ayda %5 oranında görülür.\nKaynak: Babinski (1914); Vocat ve ark. (2010, Brain)"
     }
    ]
   },
