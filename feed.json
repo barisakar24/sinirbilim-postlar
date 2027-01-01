@@ -1,6 +1,48 @@
 {
- "guncelleme": "2027-01-01T13:27:47+03:00",
+ "guncelleme": "2027-01-01T13:29:33+03:00",
  "gunler": [
+  {
+   "tarih": "2027-01-01",
+   "post": {
+    "gorsel": "2027-01-01/post.jpg",
+    "baslik": "Fare beyninde ön korteks görsel bilgiyi görme korteksi kadar keskin işliyor.",
+    "ust_ozet": "Fareler üzerinde yapılan yeni araştırma beynin ön bölgesini inceledi. Ön korteks nöronlarının onda biri görme korteksi kadar keskin görsel seçicilik gösterdi. Bu nöronların yüzde 85'i iki gözün ortak gördüğü alanı tercih etti.",
+    "aciklama": "Bilal Haider adlı araştırmacı, meslektaşının fare beyninden aldığı kayıtlara baktı. Önce bir hata olduğunu düşündü. Kayıtlar, hareket planlama ile ilgili bölgeden değil, görme korteksinden gelmiş gibi görünüyordu.\n\nAraştırmacılar fare beyninin ön korteksine ince elektrot dizileri yerleştirdi. Bu yöntemle binlerce nöronun görsel uyaranlara verdiği tepkiyi tek tek ölçtüler.\n\nSonuçlara göre ön korteks nöronlarının onda biri görsel uyaranlara keskin tepki verdi. Bu oran görme korteksindeki nöronlarla aynı düzeydeydi. Bu nöronların yüzde 85'i iki gözün birlikte gördüğü dar alanı tercih etti. Tepkileri görme korteksinden yalnızca 15 ile 25 milisaniye gecikmeli geldi.\n\nAraştırmacılar görme korteksinin bazı bölgelerini optogenetik yöntemle geçici olarak kapattı. Birincil görme korteksindeki belirli bir alan kapatılınca ön korteksteki görsel tepkiler neredeyse tamamen kayboldu. Bu da iki bölge arasında doğrudan ve özel bir bağlantı olduğunu gösterdi.\n\nKaynak: Lien, A. D., & Haider, B. (2026). Highly selective visual circuits in mouse frontal cortex. Nature Neuroscience. https://doi.org/10.1038/s41593-026-02520-9\n\n#nörobilim #beyin #psikoloji #görsel #fare",
+    "kaynak_url": "https://www.thetransmitter.org/vision/frontal-cortex-keeps-close-eye-on-visual-signals-in-mice/",
+    "doi": "10.1038/s41593-026-02520-9"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2027-01-01/hikaye_1.jpg",
+     "tasarim": "ders-notu"
+    },
+    {
+     "gorsel": "2027-01-01/hikaye_2.jpg",
+     "tasarim": "beyin-avi"
+    },
+    {
+     "gorsel": "2027-01-01/hikaye_soru.jpg",
+     "tasarim": "soru-gece",
+     "tur": "soru",
+     "soru_turu": "vaka",
+     "soru": {
+      "etiket": "VAKA SORUSU",
+      "metin": "Bir kadın yıllardır yaşadığı mahallede evinin yolunu bulamıyor, her seferinde kayboluyor. Hafızası, okuması ve yüz tanıması normal; beyin taramasında hasar yok.",
+      "soru": "Bu durumun adı ne?",
+      "siklar": [
+       "Alzheimer hastalığı",
+       "Yüz körlüğü (prozopagnozi)",
+       "Doğuştan yön bulamama",
+       "Dikkat eksikliği"
+      ],
+      "dogru": 2,
+      "aciklama": "Gelişimsel topografik yön kaybı: Beyin hasarı olmadan, çocukluktan beri zihinde çevrenin haritasını kuramama. İlk vaka 2009'da tanımlandı.",
+      "kaynak": "Iaria ve ark. (2009, Neuropsychologia)"
+     },
+     "metin": "Vaka sorusu\n\nBir kadın yıllardır yaşadığı mahallede evinin yolunu bulamıyor, her seferinde kayboluyor. Hafızası, okuması ve yüz tanıması normal; beyin taramasında hasar yok.\n\nÇıkartma sorusu: Bu durumun adı ne?\n\nŞıklar:\nA) Alzheimer hastalığı\nB) Yüz körlüğü (prozopagnozi)\nC) Doğuştan yön bulamama\nD) Dikkat eksikliği\n\nDoğru cevap: C) Doğuştan yön bulamama\n\nAçıklama: Gelişimsel topografik yön kaybı: Beyin hasarı olmadan, çocukluktan beri zihinde çevrenin haritasını kuramama. İlk vaka 2009'da tanımlandı.\nKaynak: Iaria ve ark. (2009, Neuropsychologia)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-31",
    "post": {
