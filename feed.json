@@ -1,6 +1,48 @@
 {
- "guncelleme": "2026-12-30T23:55:38+03:00",
+ "guncelleme": "2027-01-01T13:27:47+03:00",
  "gunler": [
+  {
+   "tarih": "2026-12-31",
+   "post": {
+    "gorsel": "2026-12-31/post.jpg",
+    "baslik": "Beyindeki küçük talamus bölgesi strateji değişimini yönetiyor.",
+    "ust_ozet": "Araştırmacılar 14 yetişkinin beynini fMRI ile taradı. Mediodorsal talamus adlı küçük bölgede iki farklı sinyal bulundu.",
+    "aciklama": "Virginia Tech'te yapılan bir deneyde 14 yetişkin iki farklı görevi sırayla yaptı. Katılımcılar yüzleri cinsiyetine göre ya da sahneleri şehir veya doğa manzarası olarak sınıflandırdı.\n\nHareketli kırmızı ve sarı noktalardan oluşan bir ipucu, hangi görevi yapacaklarını katılımcılara gösterdi. Araştırmacılar kuralı bazen noktaların rengine bazen hareket yönüne bağladı ve bu kuralı haber vermeden değiştirdi.\n\nYüksek çözünürlüklü fMRI ile beyin aktivitesi izlendi. Mediodorsal talamus adlı küçük bölgede iki ayrı sinyal bulundu.\n\nBir sinyal hangi kuralın geçerli olduğunu takip etti. Diğer sinyal ise kuralın ne zaman terk edilmesi gerektiğini işaret etti.\n\nAraştırmacılar bu bulgunun, beynin her detayı yeniden düşünmeden plan değiştirmesine yardım ettiğini belirtti. Aynı ekip ayrıca bir bilgisayar modeli çalışması yürüttü. Bu çalışma insanların daha az zihinsel çaba gerektiren stratejileri tercih ettiğini gösterdi.\n\nKaynak: Mengxing, L., Wang, M. B., Hwang, K., & Halassa, M. M. (2026). The human thalamus selectively represents and updates contextual signals in dynamic environments. Neuron. https://doi.org/10.1016/j.neuron.2026.11.010\n\n#nörobilim #beyin #psikoloji #talamus #biliş",
+    "kaynak_url": "https://scitechdaily.com/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+    "doi": "10.1016/j.neuron.2026.11.010"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2026-12-31/hikaye_1.jpg",
+     "tasarim": "ilk-bolum"
+    },
+    {
+     "gorsel": "2026-12-31/hikaye_2.jpg",
+     "tasarim": "kapak-galeri"
+    },
+    {
+     "gorsel": "2026-12-31/hikaye_soru.jpg",
+     "tasarim": "soru-fildisi",
+     "tur": "soru",
+     "soru_turu": "arastirma",
+     "soru": {
+      "etiket": "ARAŞTIRMA SORUSU",
+      "metin": "Gönüllüler bir videoda basketbol paslarını sayarken, goril kostümlü biri sahnenin ortasından yürüyüp geçti.",
+      "soru": "İzleyicilerin ne kadarı gorili fark etmedi?",
+      "siklar": [
+       "Neredeyse hiçbiri",
+       "Yaklaşık onda biri",
+       "Yaklaşık yarısı",
+       "Neredeyse tamamı"
+      ],
+      "dogru": 2,
+      "aciklama": "Yaklaşık yarısı: 192 izleyicinin %46'sı beklenmedik olayı görmedi. Dikkat bir işe kilitlenince göz önündeki şey bile kaçabiliyor.",
+      "kaynak": "Simons ve Chabris (1999, Perception)"
+     },
+     "metin": "Araştırma sorusu\n\nGönüllüler bir videoda basketbol paslarını sayarken, goril kostümlü biri sahnenin ortasından yürüyüp geçti.\n\nÇıkartma sorusu: İzleyicilerin ne kadarı gorili fark etmedi?\n\nŞıklar:\nA) Neredeyse hiçbiri\nB) Yaklaşık onda biri\nC) Yaklaşık yarısı\nD) Neredeyse tamamı\n\nDoğru cevap: C) Yaklaşık yarısı\n\nAçıklama: Yaklaşık yarısı: 192 izleyicinin %46'sı beklenmedik olayı görmedi. Dikkat bir işe kilitlenince göz önündeki şey bile kaçabiliyor.\nKaynak: Simons ve Chabris (1999, Perception)"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-30",
    "post": {
