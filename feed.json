@@ -1,6 +1,46 @@
 {
- "guncelleme": "2027-01-01T13:29:33+03:00",
+ "guncelleme": "2027-01-02T06:58:18+03:00",
  "gunler": [
+  {
+   "tarih": "2027-01-02",
+   "post": {
+    "gorsel": "2027-01-02/post.jpg",
+    "baslik": "Sıçan beyninde yön bulma sinyalleri hedefe kafa dönmeden önce yöneliyor.",
+    "ust_ozet": "Norveçli araştırmacılar sıçanlarda beyin hücrelerini incelemiş. Izgara hücreleri saniyede 10 kez yön değiştiren sinyal gönderiyor. Bu sinyaller hareketli hedefe kafa dönmeden önce yöneliyor.",
+    "aciklama": "Sıçan beyninde yön bulmayı sağlayan ızgara hücreleri saniyede 10 kez sinyal gönderir. Yeni araştırma bu sinyallerin hedefe göre yön değiştirdiğini gösterdi.\n\nAraştırmacılar bir yiyeceği misina ile bağlayıp arenada rastgele hareket ettirdi. Sıçanların beyin aktivitesini kaydedip bu sinyallerin hangi konumu gösterdiğini yiyeceğin yeriyle karşılaştırdı. Yiyecek yön değiştirdiğinde sinyaller sıçan başını çevirmeden önce yeni yöne kaydı.\n\nAraştırmacılar ayrıca dar bir tünelde sıçanları test etti. Sıçan geri dönemeyen tünelde çıkışa doğru yürümeden önce sinyaller 180 derece çıkış yönüne döndü. Bu durum beyindeki planlanan hareketin önceden sinyale yansıdığını gösterdi.\n\nREM uykusunda da ızgara hücreleri uzun yollar boyunca sinyal gönderdi. Sıçanlar hareketsiz yatarken bile beyin hareket eder gibi davrandı. Araştırmacılar bazı beyin bölgelerinin Alzheimer hastalığında erken etkilendiğini belirtti.\n\nKaynak: Vollan, A. Z., Schellenberger, M. F., Gardner, R. J., Moser, M. B., & Moser, E. I. (2026). Adaptive modulation of theta sweeps in the brain's navigation circuit. Science. https://doi.org/10.1126/science.aef4184\n\n#nörobilim #beyin #psikoloji #sıçanlar #yönbulma",
+    "kaynak_url": "https://scitechdaily.com/a-hidden-brain-mechanism-may-explain-how-we-mentally-navigate-the-world/",
+    "doi": "10.1126/science.aef4184"
+   },
+   "hikayeler": [
+    {
+     "gorsel": "2027-01-02/hikaye_1.jpg",
+     "tasarim": "akis"
+    },
+    {
+     "gorsel": "2027-01-02/hikaye_2.jpg",
+     "tasarim": "minimal"
+    },
+    {
+     "gorsel": "2027-01-02/hikaye_soru.jpg",
+     "tasarim": "soru-lab",
+     "tur": "soru",
+     "soru_turu": "dogru_yanlis",
+     "soru": {
+      "etiket": "DOĞRU MU, YANLIŞ MI?",
+      "metin": "Ders, kişinin öğrenme stiline (görsel, işitsel...) uygun anlatılırsa daha iyi öğrenilir.",
+      "soru": "Doğru mu, yanlış mı?",
+      "siklar": [
+       "Doğru",
+       "Yanlış"
+      ],
+      "dogru": 1,
+      "aciklama": "Yanlış. Doğru kurulmuş deneylerde bu fikre neredeyse hiç kanıt bulunmadı; öğretmenlerin büyük çoğunluğu yine de inanıyor.",
+      "kaynak": "Pashler ve ark. (2008, Psychological Science in the Public Interest); Newton ve Salvi (2020)"
+     },
+     "metin": "Doğru mu, yanlış mı?\n\nDers, kişinin öğrenme stiline (görsel, işitsel...) uygun anlatılırsa daha iyi öğrenilir.\n\nÇıkartma sorusu: Doğru mu, yanlış mı?\n\nŞıklar:\nA) Doğru\nB) Yanlış\n\nDoğru cevap: B) Yanlış\n\nAçıklama: Yanlış. Doğru kurulmuş deneylerde bu fikre neredeyse hiç kanıt bulunmadı; öğretmenlerin büyük çoğunluğu yine de inanıyor.\nKaynak: Pashler ve ark. (2008, Psychological Science in the Public Interest); Newton ve Salvi (2020)"
+    }
+   ]
+  },
   {
    "tarih": "2027-01-01",
    "post": {
